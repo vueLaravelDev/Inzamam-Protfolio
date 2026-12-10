@@ -2,549 +2,1219 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inzamam Ul Haq | Full Stack Developer (Laravel, Vue.js, Inertia.js)</title>
-<meta name="description" content="Inzamam Ul Haq is a Full Stack Developer in Faisalabad, Pakistan with 4.5+ years of experience building POS, hospital and inventory systems with Laravel, Vue.js and Inertia.js.">
-<meta name="theme-color" content="#000000">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inzamam Ul Haq | Full Stack Developer · Laravel, Vue.js, Inertia.js</title>
+<meta name="description" content="Inzamam Ul Haq is a full stack developer in Faisalabad, Pakistan building custom web apps, POS, ERP and management systems with Laravel, Vue.js, Inertia.js and MySQL.">
+<meta name="theme-color" content="#0a0b0d">
+<meta property="og:title" content="Inzamam Ul Haq · Full Stack Developer">
+<meta property="og:description" content="Custom web apps, POS & management systems, APIs and real-time features with Laravel + Vue.js.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Inzamam Ul Haq | Full Stack Developer">
-<meta property="og:description" content="Laravel, Vue.js and Inertia.js developer building POS, hospital and inventory systems.">
-<meta property="og:image" content="protfolio.jpeg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Inzamam Ul Haq","jobTitle":"Full Stack Developer","email":"mailto:inzamammalick501@gmail.com","telephone":"+923346081794","address":{"@type":"PostalAddress","addressLocality":"Faisalabad","addressCountry":"PK"},"knowsAbout":["Laravel","Vue.js","Inertia.js","PHP","MySQL","REST APIs","Tailwind CSS"],"sameAs":["https://www.linkedin.com/in/inzamam-malick-b8053a246/","https://github.com/inzamammalick501"]}</script>
+<meta property="og:image" content="images/me.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0d'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23b6ff3c'%3EIH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/me.jpg">
 <style>
-:root{--bg:#000;--panel:#08090b;--line:#181b21;--text:#f3f6f9;--muted:#8a94a0;--soft:#b3bdc8;--neon:#18c8ff;--blue:#0a84ff}
+/* ================= TOKENS & THEMES ================= */
+:root{--fh:'Geist','Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif;--fb:'Geist','Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif;--fm:'Geist Mono',ui-monospace,'Cascadia Code',Consolas,'Courier New',monospace}
+:root,[data-t=graphite]{--bg:#0a0b0d;--bg2:#0e1014;--pan:#12141a;--pan2:#181b22;--ln:#242830;--tx:#eef1f4;--mu:#8a919c;--ac:#b6ff3c;--ac2:#38bdf8;--ac3:#f472b6;--ink:#0a1200;--sh:0 30px 80px rgba(0,0,0,.55);color-scheme:dark}
+[data-t=blueprint]{--bg:#0b2545;--bg2:#0d2a4f;--pan:#0f3159;--pan2:#133a68;--ln:#2a5a8f;--tx:#eaf4ff;--mu:#9bbbdc;--ac:#ffffff;--ac2:#7dd3fc;--ac3:#fda4af;--ink:#0b2545;--sh:0 30px 80px rgba(0,10,30,.55);color-scheme:dark}
+[data-t=gold]{--bg:#0b0a08;--bg2:#100e0b;--pan:#15130e;--pan2:#1c1912;--ln:#2e2a1e;--tx:#f5efe2;--mu:#a39a86;--ac:#e8c26a;--ac2:#f0d393;--ac3:#f59e0b;--ink:#1a1204;--sh:0 30px 80px rgba(0,0,0,.6);color-scheme:dark}
+[data-t=paper]{--bg:#f5f3ee;--bg2:#efece5;--pan:#ffffff;--pan2:#faf8f4;--ln:#d9d4c7;--tx:#14130f;--mu:#6a655a;--ac:#d9360b;--ac2:#2563eb;--ac3:#9333ea;--ink:#ffffff;--sh:0 30px 70px rgba(40,30,10,.14);color-scheme:light}
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.logo{font-family:'Sora',sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+.hg>*{min-width:0}
+body{background:var(--bg);color:var(--tx);font:400 .97rem/1.7 var(--fb);overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background .5s,color .5s}
+body.lock{overflow:hidden}
+.grid-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(color-mix(in srgb,var(--ln) 40%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--ln) 40%,transparent) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 80% 60% at 50% 20%,#000 30%,transparent 80%)}
+.blob{position:fixed;z-index:0;pointer-events:none;border-radius:50%;filter:blur(90px);opacity:.22;will-change:transform}
+.b1{width:520px;height:520px;background:var(--ac);top:-160px;right:-120px}
+.b2{width:460px;height:460px;background:var(--ac2);top:40%;left:-220px;opacity:.14}
+.b3{width:380px;height:380px;background:var(--ac3);bottom:-180px;right:10%;opacity:.1}
+.noise{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--neon);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
-::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#000}::-webkit-scrollbar-thumb{background:#1c2733;border-radius:4px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--neon);color:#001018;padding:8px 14px;border-radius:6px;z-index:99}.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:6px}
+img{max-width:100%;display:block}
+::selection{background:var(--ac);color:var(--ink)}
+.w{max-width:1220px;margin:0 auto;padding:0 24px;position:relative}
+.mo{font-family:var(--fm)}
+.serif{font-family:var(--fh);font-style:normal;font-weight:700;background:linear-gradient(100deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent!important}
+h1,h2,h3,.fbig,.sts strong,.sm2 strong,.ch-hd h4,.logo{font-family:var(--fh)!important}
+h1,h2{font-weight:700!important}
+h1{letter-spacing:-.045em!important}h2{letter-spacing:-.03em!important;line-height:1.12!important}
+h3{font-weight:600!important;letter-spacing:-.01em!important}
+body{font-feature-settings:normal}
+/* UI text uses Inter; mono stays only for code-like bits (typing line, code cards, studio output) */
+.btn,.lk a,.lab,.badge,.hi,.flt button,.fl button,.fl a,.sv .go,.sv .n,.sv .ft,.tags span,.tools span,.sts div,.mdl small,.mdl .tag,.st small,.dot,.xp small,.pb small,.ci small,.hrs,.fg,.fn,.ch-hd p,.ch-note,.msg small,.ch-day,.ldi span,.mmf,#mm a small,.tb2 button,.sm2 div,label,.lbl,.mb h4,.skg h3 small,.sr div:last-child small,.ring b,.scr,.cp button,.md label,.toast,.shot .ov span,.cbt .bdg{font-family:var(--fb)!important}
+.btn{font-weight:600!important;letter-spacing:0!important;font-size:.88rem}
+.btn.sm{font-size:.8rem}
+.lab{font-weight:600!important;letter-spacing:.16em!important}
+.lk a{font-weight:500!important;letter-spacing:.04em!important;font-size:.74rem!important}
+.big-cta .serif{background:none;color:var(--ink)!important;text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:8px}
 
-nav{position:fixed;inset:0 0 auto 0;z-index:50;padding:18px 0;background:#000;transition:.3s}
-nav.solid{background:rgba(0,0,0,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 0}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:24px}
-.logo{font-weight:700;font-size:1.15rem;letter-spacing:-.01em}.logo span{color:var(--neon)}
-.links{display:flex;gap:26px}
-.links a{color:var(--muted);font-size:.9rem;transition:color .2s;padding:4px 0;border-bottom:1px solid transparent}
-.links a:hover,.links a.on{color:var(--text);border-color:var(--neon)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:8px;font:600 .94rem 'Inter',sans-serif;border:1px solid transparent;cursor:pointer;transition:.25s}
-.btn-neon{background:var(--neon);color:#001018}.btn-neon:hover{background:#5ddcff;box-shadow:0 0 28px rgba(24,200,255,.4)}
-.btn-ghost{border-color:#2a303a;color:var(--text)}.btn-ghost:hover{border-color:var(--neon);color:var(--neon)}
-.btn-sm{padding:9px 18px;font-size:.86rem}
-.burger{display:none;background:none;border:0;color:var(--text);font-size:1.35rem;cursor:pointer;padding:6px}
-.drawer{display:none;background:#000;border-bottom:1px solid var(--line);padding:6px 28px 20px}
-.drawer.open{display:block}
-.drawer a{display:block;padding:13px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+/* ================= LOADER ================= */
+#ld{position:fixed;inset:0;z-index:200;background:var(--bg);display:grid;place-items:center;transition:transform .9s cubic-bezier(.77,0,.18,1);animation:ldauto .1s 3s forwards}
+#ld.done{transform:translateY(-100%)}
+@keyframes ldauto{to{transform:translateY(-100%)}}
+.ldi{display:grid;justify-items:center;gap:18px}
+.ldi b{font:700 3.2rem var(--fm);color:var(--ac);letter-spacing:-.04em;animation:ldp 1.2s ease-in-out infinite}
+@keyframes ldp{50%{opacity:.4;transform:scale(.96)}}
+.ldbar{width:180px;height:2px;background:var(--ln);border-radius:2px;overflow:hidden}
+.ldbar i{display:block;height:100%;width:0;background:var(--ac);transition:width .15s}
+.ldi span{font:.72rem var(--fm);color:var(--mu);letter-spacing:.2em}
 
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:110px 0 70px}
-.hero .wrap{position:relative;z-index:2;width:100%}
-.hero-copy{max-width:720px}
-.hero .wrap,.wrap.nav-in{max-width:1440px;padding:0 56px}
-.role{color:var(--neon);font-weight:500;margin-bottom:20px;display:flex;align-items:center;gap:14px}
-.role::before{content:"";width:36px;height:2px;background:var(--neon)}
-h1{font-size:clamp(2.6rem,5.6vw,4.8rem);line-height:1.02;letter-spacing:-.04em;font-weight:700;margin-bottom:26px}
-.lead{color:var(--muted);font-size:1.15rem;max-width:520px;margin-bottom:26px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
-.chips span{padding:5px 13px;border:1px solid #232a34;border-radius:99px;font-size:.8rem;color:var(--soft)}
-.cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:52px}
-.facts{display:flex;border-top:1px solid var(--line);padding-top:26px}
-.facts div{padding-right:34px;margin-right:34px;border-right:1px solid var(--line)}
-.facts div:last-child{border:0;margin:0;padding:0}
-.facts strong{display:block;font:600 1.9rem/1.1 'Sora',sans-serif}
-.facts span{color:var(--muted);font-size:.86rem}
-.photo{position:absolute;top:76px;right:0;bottom:0;width:45%;z-index:1;background:radial-gradient(60% 55% at 62% 38%,rgba(10,132,255,.32),transparent 75%)}
-.photo img,.photo .ph{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 36%),linear-gradient(0deg,transparent,#000 22%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 36%),linear-gradient(0deg,transparent,#000 22%);mask-composite:intersect}
-.photo .ph{display:grid;place-items:center;font:700 9rem 'Sora',sans-serif;color:var(--neon)}
-.photo::after{content:"";position:absolute;left:0;top:14%;bottom:14%;width:1px;background:linear-gradient(180deg,transparent,var(--neon),transparent)}
-.now{position:absolute;right:36px;bottom:42px;z-index:3;padding:16px 20px;border:1px solid #1f2a36;border-radius:12px;background:rgba(0,0,0,.75);backdrop-filter:blur(12px);max-width:270px}
-.now small{display:flex;align-items:center;gap:9px;color:var(--neon);font-size:.8rem;font-weight:500;margin-bottom:4px}
-.now small i{width:7px;height:7px;border-radius:50%;background:var(--neon);box-shadow:0 0 10px var(--neon)}
-.now p{font-size:.9rem;line-height:1.5}
+/* ================= CURSOR ================= */
+.cur-dot,.cur-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:190;border-radius:50%;opacity:0;transition:opacity .3s}
+.cur-dot{width:6px;height:6px;background:var(--ac);margin:-3px 0 0 -3px}
+.cur-ring{width:36px;height:36px;border:1px solid color-mix(in srgb,var(--ac) 70%,transparent);margin:-18px 0 0 -18px;transition:opacity .3s,width .3s,height .3s,margin .3s,background .3s}
+.cur-ring.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:color-mix(in srgb,var(--ac) 10%,transparent)}
+@media (hover:hover) and (pointer:fine){body.cur-on .cur-dot,body.cur-on .cur-ring{opacity:1}}
 
-.strip{border-block:1px solid var(--line);background:var(--panel)}
-.strip ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;padding:22px 0;color:var(--muted);font-weight:500;font-size:.95rem}
-.strip li{transition:color .2s}.strip li:hover{color:var(--neon)}
+/* ================= NAV ================= */
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));z-index:120}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .4s,border-color .4s,transform .45s cubic-bezier(.2,.8,.2,1);border-bottom:1px solid transparent}
+nav.sc{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(16px) saturate(1.4);border-color:var(--ln)}
+nav.hide{transform:translateY(-100%)}
+.ni{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px}
+.logo{font:700 1rem var(--fm);white-space:nowrap;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--ac);color:var(--ink);display:grid;place-items:center;font-style:normal;font-size:.8rem;transition:transform .5s}
+.logo:hover i{transform:rotate(-12deg) scale(1.08)}
+.logo b{color:var(--ac)}
+.lk{display:flex;gap:4px;padding:5px;border:1px solid var(--ln);border-radius:99px;background:color-mix(in srgb,var(--pan) 70%,transparent);position:relative}
+.lk a{position:relative;z-index:1;padding:7px 14px;border-radius:99px;font:500 .7rem var(--fm);letter-spacing:.08em;color:var(--mu);transition:color .3s}
+.lk a:hover{color:var(--tx)}
+.lk a.on{color:var(--ink)}
+.lk .pill-bg{position:absolute;top:5px;bottom:5px;left:0;width:0;border-radius:99px;background:var(--ac);transition:left .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1),opacity .3s;opacity:0}
+.nr{display:flex;gap:10px;align-items:center}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--ln);background:var(--pan);cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--tx);border-radius:2px;transition:.35s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:25px}
+.menu-open .burger span:nth-child(1){top:21px;transform:rotate(45deg)}
+.menu-open .burger span:nth-child(2){top:21px;transform:rotate(-45deg)}
+#mm{position:fixed;inset:0;z-index:95;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:90px 28px 40px;clip-path:circle(0 at calc(100% - 46px) 38px);transition:clip-path .7s cubic-bezier(.77,0,.18,1);visibility:hidden}
+.menu-open #mm{clip-path:circle(150% at calc(100% - 46px) 38px);visibility:visible}
+#mm a{font:700 clamp(2rem,9vw,3rem)/1.25 var(--fh);letter-spacing:-.03em;display:flex;gap:14px;align-items:baseline;opacity:0;transform:translateY(30px);transition:.5s}
+#mm a small{font:.7rem var(--fm);color:var(--ac)}
+.menu-open #mm a{opacity:1;transform:none}
+#mm .mmf{margin-top:34px;font:.78rem var(--fm);color:var(--mu)}
 
-section{padding:112px 0}
-.head{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;margin-bottom:56px;align-items:end}
-.head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.03em}
-.head p{color:var(--muted);max-width:480px}
+/* ================= BUTTONS ================= */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:12px;font:700 .8rem var(--fm);letter-spacing:.02em;cursor:pointer;border:1px solid var(--ln);background:var(--pan);color:var(--tx);transition:border-color .3s,box-shadow .3s,background .3s,color .3s;overflow:hidden;isolation:isolate}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--ac);transform:translateY(101%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{border-color:var(--ac);color:var(--ink)}
+.btn:hover::after{transform:none}
+.btn .ar{transition:transform .35s}
+.btn:hover .ar{transform:translateX(4px)}
+.pr{background:var(--ac);color:var(--ink);border-color:transparent}
+.pr::after{background:var(--tx)}
+.pr:hover{color:var(--bg);box-shadow:0 14px 40px color-mix(in srgb,var(--ac) 35%,transparent)}
+.sm{padding:10px 16px;font-size:.72rem;border-radius:10px}
+.mag{will-change:transform;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
 
-.about{display:grid;grid-template-columns:1.4fr 1fr;gap:64px;align-items:start}
-.about>div>p{color:var(--soft);margin-bottom:18px;max-width:640px}
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
-.pillars div{padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
-.pillars i{color:var(--neon);font-size:1.2rem;margin-bottom:12px;display:block}
-.pillars h3{font-size:1rem;margin-bottom:6px}
-.pillars p{color:var(--muted);font-size:.88rem;line-height:1.55;margin:0}
-.glance{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:8px 28px}
-.glance div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
-.glance div:last-child{border:0}
-.glance dt{color:var(--muted);font-size:.9rem}
-.glance dd{text-align:right;font-weight:500;font-size:.93rem}
+/* ================= SECTION BASICS ================= */
+section{padding:120px 0;position:relative;z-index:2}
+.lab{display:inline-flex;align-items:center;gap:10px;font:500 .7rem var(--fm);letter-spacing:.22em;color:var(--ac);margin-bottom:16px}
+.lab::before{content:"";width:28px;height:1px;background:var(--ac)}
+h2{font:700 clamp(2rem,4.6vw,3.5rem)/1.04 var(--fh);letter-spacing:-.04em;margin-bottom:18px;max-width:820px}
+h2 em{font-style:normal;color:var(--ac)}
+h2 .serif{color:var(--ac)}
+.sub{color:var(--mu);max-width:620px;font-size:1.04rem;margin-bottom:52px}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0) * 90ms)}
+.rv.on{opacity:1;transform:none}
+.rv-l{transform:translateX(-50px)}.rv-r{transform:translateX(50px)}.rv-s{transform:scale(.92)}
+.rv-l.on,.rv-r.on,.rv-s.on{transform:none}
+.wrd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.wrd>span{display:inline-block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i) * 55ms)}
+.on .wrd>span,.wrd.on>span{transform:none}
 
-.work{border-top:1px solid var(--line)}
-.item{display:grid;grid-template-columns:.7fr 1.5fr 1fr;gap:36px;padding:38px 20px;margin:0 -20px;border-bottom:1px solid var(--line);align-items:start;transition:background .3s}
-.item:hover{background:var(--panel)}.item:hover h3{color:var(--neon)}
-.cat{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:.9rem}
-.cat i{width:44px;height:44px;border-radius:10px;border:1px solid #1f2a36;display:grid;place-items:center;color:var(--neon);font-size:1.1rem;background:#05080c;flex:none}
-.item h3{font-size:1.4rem;letter-spacing:-.02em;margin-bottom:8px;transition:color .25s}
-.item p{color:var(--muted);font-size:.96rem;max-width:520px}
-.item .for{color:var(--soft);font-size:.9rem;margin-top:10px}
-.item .for b{color:var(--text);font-weight:600}
-.feat{list-style:none;display:grid;gap:6px;margin-top:16px;font-size:.88rem;color:var(--soft)}
-.feat li{position:relative;padding-left:18px}
-.feat li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:1px;background:var(--neon)}
-.stack{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
-.stack span{padding:5px 13px;border:1px solid #232a34;border-radius:99px;font-size:.8rem;color:var(--soft)}
+/* ================= HERO ================= */
+header{position:relative;z-index:2;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:120px 0 60px}
+.hg{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;width:100%}
+.hx{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.ready .hx{opacity:1;transform:none}
+.badge{display:inline-flex;gap:10px;align-items:center;padding:8px 16px 8px 10px;border:1px solid var(--ln);border-radius:99px;font:.72rem var(--fm);color:var(--mu);margin-bottom:26px;background:color-mix(in srgb,var(--pan) 70%,transparent)}
+.badge i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pp 1.8s infinite}
+@keyframes pp{70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.hi{font:500 1rem var(--fm);color:var(--ac);margin-bottom:12px}
+h1{font:700 clamp(2.8rem,7.4vw,6.6rem)/.95 var(--fh);letter-spacing:-.06em;margin-bottom:26px}
+h1 .ml{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .ml>span{display:inline-block;transform:translateY(110%) rotate(4deg);transform-origin:left bottom;transition:transform 1.1s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d)}
+.ready h1 .ml>span{transform:none}
+h1 .stroke{color:transparent;-webkit-text-stroke:1.5px var(--tx)}
+h1 .serif{color:var(--ac);font-size:1.05em}
+.ty{font:500 1.02rem var(--fm);margin-bottom:14px;min-height:1.7em}
+.ty b{color:var(--ac);font-weight:500}
+.caret{display:inline-block;width:9px;height:1.1em;background:var(--ac);margin-left:3px;vertical-align:-.18em;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{color:var(--mu);max-width:540px;margin-bottom:32px;font-size:1.05rem}
+.lead strong{color:var(--tx);font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.sts{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:12px 38px;margin-top:44px;padding-top:28px;border-top:1px dashed var(--ln)}
+.sts div{font:.66rem var(--fm);color:var(--mu);letter-spacing:.12em}
+.sts strong{display:block;font:700 2.2rem/1.05 var(--fh);color:var(--tx);letter-spacing:-.03em}
+.sts strong sup{color:var(--ac);font-size:.55em}
+.so{display:flex;gap:10px;margin-top:28px}
+.so a{width:44px;height:44px;border:1px solid var(--ln);border-radius:12px;display:grid;place-items:center;color:var(--mu);transition:.35s;background:color-mix(in srgb,var(--pan) 60%,transparent)}
+.so a svg{width:18px;height:18px}
+.so a:hover{background:var(--ac);color:var(--ink);border-color:transparent;transform:translateY(-4px) rotate(-6deg)}
 
-.svc{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
-.s{display:grid;grid-template-columns:44px 1fr;gap:20px;padding:30px 0;border-top:1px solid var(--line)}
-.s i{color:var(--neon);font-size:1.3rem;padding-top:4px}
-.s h3{font-size:1.1rem;margin-bottom:6px}
-.s p{color:var(--muted);font-size:.94rem}
+/* portrait */
+.stage{position:relative;width:min(460px,86vw);aspect-ratio:1;margin:0 auto}
+.rg{position:absolute;border:1px dashed color-mix(in srgb,var(--ac) 35%,var(--ln));border-radius:50%;animation:sp 36s linear infinite}
+.r1{inset:-4%}.r2{inset:9%;animation-duration:26s;animation-direction:reverse}
+@keyframes sp{to{transform:rotate(360deg)}}
+.chip{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);padding:7px 13px;border-radius:99px;border:1px solid var(--ac);background:var(--bg);font:700 .66rem var(--fm);color:var(--ac);white-space:nowrap;animation:cs 36s linear infinite;box-shadow:0 0 24px color-mix(in srgb,var(--ac) 22%,transparent)}
+.chip.b{top:100%}.chip.l{top:50%;left:0}.chip.r{top:50%;left:100%}
+.r2 .chip{animation:cs2 26s linear infinite;border-color:var(--ac2);color:var(--ac2)}
+@keyframes cs{to{transform:translate(-50%,-50%) rotate(-360deg)}}
+@keyframes cs2{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.por{position:absolute;inset:19%;border-radius:38% 62% 55% 45%/45% 45% 55% 55%;overflow:hidden;background:linear-gradient(145deg,var(--pan2),var(--pan));border:2px solid var(--ac);box-shadow:0 0 90px color-mix(in srgb,var(--ac) 28%,transparent),var(--sh);animation:morph 12s ease-in-out infinite;transform-style:preserve-3d}
+@keyframes morph{50%{border-radius:58% 42% 38% 62%/55% 60% 40% 45%}}
+.por img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;opacity:0;transform:scale(1.12);transition:opacity 1s,transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.por.ok img{opacity:1;transform:scale(1)}
+.por .sk{position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,color-mix(in srgb,var(--tx) 8%,transparent) 50%,transparent 70%);background-size:200% 100%;animation:shim 1.4s linear infinite}
+@keyframes shim{to{background-position:-200% 0}}
+.por.ok .sk,.por.no .sk{display:none}
+.mono{position:absolute;inset:0;display:none;place-items:center;font:700 clamp(3rem,10vw,5rem) var(--fh);letter-spacing:-.06em;color:var(--ac);background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--ac) 20%,transparent),transparent 60%)}
+.mono small{position:absolute;bottom:16%;font:.55rem var(--fm);letter-spacing:.2em;color:var(--mu)}
+.por.no .mono{display:grid}
+.fc{position:absolute;z-index:3;padding:12px 14px;border-radius:14px;border:1px solid var(--ln);background:color-mix(in srgb,var(--pan) 88%,transparent);backdrop-filter:blur(12px);box-shadow:var(--sh);font:.7rem/1.5 var(--fm);animation:flt 6s ease-in-out infinite}
+.fc b{color:var(--ac);font-weight:700}
+.fc1{top:4%;left:-8%}.fc2{bottom:8%;right:-10%;animation-delay:-3s}.fc3{bottom:-2%;left:2%;animation-delay:-1.5s}
+.fc .k{color:var(--ac3)}.fc .s{color:var(--ac2)}
+@keyframes flt{50%{transform:translateY(-12px)}}
+.scr{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:grid;justify-items:center;gap:8px;font:.62rem var(--fm);letter-spacing:.2em;color:var(--mu);z-index:3}
+.scr i{width:22px;height:36px;border:1.5px solid var(--mu);border-radius:12px;position:relative}
+.scr i::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;background:var(--ac);border-radius:2px;animation:wh 1.8s infinite}
+@keyframes wh{70%{transform:translateY(12px);opacity:0}100%{opacity:0}}
 
-.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
-.steps div{padding:32px 28px 8px 0}
-.steps span{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--neon);border-radius:50%;color:var(--neon);font:600 .95rem 'Sora',sans-serif;margin-bottom:18px}
-.steps h3{font-size:1.1rem;margin-bottom:8px}
-.steps p{color:var(--muted);font-size:.93rem}
-
-.eng{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.eng div{padding:30px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
-.eng i{color:var(--neon);font-size:1.3rem;margin-bottom:16px;display:block}
-.eng h3{font-size:1.1rem;margin-bottom:8px}
-.eng p{color:var(--muted);font-size:.93rem;margin-bottom:14px}
-.eng ul{list-style:none;display:grid;gap:6px;color:var(--soft);font-size:.88rem}
-.eng li{position:relative;padding-left:18px}
-.eng li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:1px;background:var(--neon)}
-
-.skills{background:var(--panel);border-block:1px solid var(--line)}
-.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.sk>div{padding:30px;border:1px solid var(--line);border-radius:14px;background:#000}
-.sk h3{font-size:1rem;margin-bottom:18px;display:flex;gap:12px;align-items:center}
-.sk h3 i{color:var(--neon)}
-.sk ul{list-style:none;display:grid;gap:10px;color:var(--soft);font-size:.95rem}
-.sk li{border-bottom:1px solid var(--line);padding-bottom:10px}.sk li:last-child{border:0}
-
-.xp{display:grid;grid-template-columns:1fr 2fr;gap:40px;padding:38px 0;border-top:1px solid var(--line)}
-.xp:last-child{border-bottom:1px solid var(--line)}
-.xp .when{color:var(--neon);font-weight:500}
-.xp .when small{display:block;color:var(--muted);font-weight:400;margin-top:2px}
-.xp h3{font-size:1.35rem;margin-bottom:2px}
-.xp .org{color:var(--muted);margin-bottom:18px}
-.xp ul{list-style:none;display:grid;gap:10px;color:var(--soft);font-size:.96rem}
-.xp li{position:relative;padding-left:22px}
-.xp li::before{content:"";position:absolute;left:0;top:.75em;width:9px;height:1px;background:var(--neon)}
-
-.faq{max-width:820px}
-.faq details{border-top:1px solid var(--line)}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:22px 0;font:600 1.05rem 'Sora',sans-serif;display:flex;justify-content:space-between;gap:20px;align-items:center}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--neon);font-size:1.5rem;transition:transform .25s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{color:var(--muted);padding:0 40px 24px 0;max-width:700px}
-
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
-.contact h2{font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.08;letter-spacing:-.035em;margin-bottom:22px}
-.contact>div>p{color:var(--muted);margin-bottom:34px;max-width:440px}
-.mail{display:inline-block;font:600 1.25rem 'Sora',sans-serif;border-bottom:2px solid var(--neon);padding-bottom:4px;margin-bottom:34px;word-break:break-all}
-.mail:hover{color:var(--neon)}
-.det{display:grid;gap:16px;margin-bottom:30px;color:var(--muted)}
-.det div{display:flex;gap:16px;align-items:center}
-.det i{color:var(--neon);width:20px;text-align:center}
-.social{display:flex;gap:10px}
-.social a{width:44px;height:44px;border:1px solid #232a34;border-radius:10px;display:grid;place-items:center;color:var(--muted);transition:.25s}
-.social a:hover{border-color:var(--neon);color:var(--neon)}
-form{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:34px;display:grid;gap:16px}
-.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-label{display:block;font-size:.84rem;color:var(--muted);margin-bottom:6px}
-input,textarea,select{width:100%;padding:13px 15px;background:#000;border:1px solid #1f242c;border-radius:9px;color:var(--text);font:inherit;font-size:.95rem;transition:.2s}
-input:focus,textarea:focus,select:focus{outline:0;border-color:var(--neon);box-shadow:0 0 0 3px rgba(24,200,255,.12)}
-textarea{min-height:130px;resize:vertical}
-.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
-form .btn{justify-content:center}
-.fstatus{font-size:.9rem;min-height:1.3em;color:var(--muted)}
-.fstatus.ok{color:#4ade80}.fstatus.err{color:#ff7a7a}
-.btn[disabled]{opacity:.6;cursor:wait}
-
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.88rem}
-.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;align-items:center}
-.top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid #2a303a;background:rgba(0,0,0,.8);color:var(--neon);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:40;cursor:pointer}
-.top.show{opacity:1;pointer-events:auto}
-
-.in{opacity:0;transform:translateY(16px);animation:in .8s ease forwards}
-.in:nth-child(2){animation-delay:.08s}.in:nth-child(3){animation-delay:.16s}.in:nth-child(4){animation-delay:.24s}.in:nth-child(5){animation-delay:.32s}.in:nth-child(6){animation-delay:.4s}
-@keyframes in{to{opacity:1;transform:none}}
-
-@media(max-width:960px){
-  .links,.nav-cta{display:none}.burger{display:block}
-  .hero .wrap,.wrap.nav-in{padding:0 28px}
-  .hero{flex-direction:column;align-items:stretch;padding:80px 0 56px}
-  .photo{position:relative;top:auto;width:100%;height:430px;margin-bottom:34px}
-  .photo img,.photo .ph{-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent);mask-image:linear-gradient(180deg,#000 60%,transparent);-webkit-mask-composite:source-over;mask-composite:add}
-  .photo::after{display:none}
-  .now{left:24px;right:auto;bottom:50px}
-  .head,.contact,.xp,.svc,.sk,.about,.eng{grid-template-columns:1fr}
-  .about{gap:36px}
-  .item{grid-template-columns:1fr;gap:18px;margin:0;padding:30px 0}
-  .stack{justify-content:flex-start}
-  .head{gap:14px}.xp{gap:10px}
-  .steps{grid-template-columns:1fr 1fr}
-}
-@media(max-width:560px){
-  section{padding:76px 0}
-  .f2,.pillars,.steps{grid-template-columns:1fr}
-  .facts div{padding-right:20px;margin-right:20px}
-  .strip ul{justify-content:flex-start}
-  form{padding:24px}
-}
-/* developer animations */
-#bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--neon);z-index:60;box-shadow:0 0 10px var(--neon)}
-.hero::before{content:"";position:absolute;inset:0;z-index:0;background-image:radial-gradient(#1d2833 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:linear-gradient(90deg,#000,transparent 65%);mask-image:linear-gradient(90deg,#000,transparent 65%)}
-.cur{display:inline-block;width:2px;height:1.1em;background:var(--neon);margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(2) infinite}
-@keyframes blink{50%{opacity:0}}
-.code{position:absolute;left:-20px;bottom:42px;z-index:3;width:340px;border:1px solid #1f2a36;border-radius:12px;background:rgba(5,8,12,.9);backdrop-filter:blur(12px);box-shadow:0 20px 50px rgba(0,0,0,.55);font:.76rem/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;animation:float 6s ease-in-out infinite}
-.code .bar2{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #1a222c;color:#6b7686;font-size:.72rem}
-.code .bar2 i{width:9px;height:9px;border-radius:50%;background:#2a3440}
-.code .bar2 i:first-child{background:#ff5f57}.code .bar2 i:nth-child(2){background:#febc2e}.code .bar2 i:nth-child(3){background:#28c840}
-.code .bar2 span{margin-left:8px}
-.code .body{padding:14px 16px;white-space:pre;color:#d6dde6}
-.ln{display:block;opacity:0;transform:translateX(-8px);animation:ln .45s ease forwards;animation-delay:calc(1.4s + var(--i)*.55s)}
-@keyframes ln{to{opacity:1;transform:none}}
-@keyframes float{50%{transform:translateY(-8px)}}
-.code .c{color:#5c6b7a}.code .k{color:#c792ea}.code .f{color:#82aaff}.code .s{color:#c3e88d}.code .v{color:var(--neon)}
-.ok{color:#4ade80}.ok::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#4ade80;margin-right:8px;animation:pulse 1.6s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(74,222,128,0);opacity:.6}}
-.strip{overflow:hidden}.strip .wrap{max-width:none;padding:0}
-.strip ul{flex-wrap:nowrap;width:max-content;gap:0 56px;padding:22px 56px 22px 0;justify-content:flex-start;animation:mq 30s linear infinite}
-.strip li{white-space:nowrap}.strip:hover ul{animation-play-state:paused}
+/* ================= MARQUEE ================= */
+.mq{position:relative;z-index:2;border-block:1px solid var(--ln);background:var(--bg2);padding:22px 0;overflow:hidden;transform:rotate(-1.2deg) scale(1.02);margin:10px 0}
+.mq.alt{transform:rotate(1deg) scale(1.02);background:var(--ac);border:0;margin-top:-34px}
+.mq.alt .mqt span{color:var(--ink)}.mq.alt .mqt span::after{color:var(--ink)}
+.mqt{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq.alt .mqt{animation-direction:reverse;animation-duration:44s}
+.mq:hover .mqt{animation-play-state:paused}
+.mqt span{font:700 clamp(1.3rem,2.6vw,2rem) var(--fh);letter-spacing:-.02em;padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px;color:var(--tx)}
+.mqt span::after{content:"✦";color:var(--ac);font-size:.7em}
 @keyframes mq{to{transform:translateX(-50%)}}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.rv.vis{opacity:1;transform:none}
-@media(max-width:1100px){.code{display:none}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.in,.rv,.ln{opacity:1;transform:none}.strip ul{flex-wrap:wrap;width:auto}}
+
+/* ================= ABOUT ================= */
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.ab p.big{font:500 clamp(1.15rem,1.9vw,1.5rem)/1.6 var(--fb);letter-spacing:-.011em}
+.ab p.big .w1{color:var(--mu);transition:color .4s}
+.ab p.big .w1.lit{color:var(--tx)}
+.ab p.big em{font-style:normal;color:var(--ac)}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.val{padding:24px;border:1px solid var(--ln);border-radius:18px;background:var(--pan);transition:.4s}
+.val:hover{border-color:var(--ac);transform:translateY(-4px)}
+.val i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--ac) 14%,transparent);color:var(--ac);margin-bottom:14px}
+.val i svg{width:22px;height:22px}
+.val h3{font:700 1.05rem var(--fh);margin-bottom:6px}
+.val p{color:var(--mu);font-size:.88rem;line-height:1.6}
+
+/* ================= SERVICES ================= */
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{position:relative;padding:28px 24px 24px;border:1px solid var(--ln);border-radius:22px;background:var(--pan);overflow:hidden;display:flex;flex-direction:column;gap:12px;transition:border-color .4s,transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .4s;transform-style:preserve-3d}
+.sv::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--ac) 16%,transparent),transparent 55%);opacity:0;transition:opacity .4s;pointer-events:none}
+.sv:hover{border-color:color-mix(in srgb,var(--ac) 70%,var(--ln));box-shadow:var(--sh)}
+.sv:hover::before{opacity:1}
+.sv>*{position:relative}
+.sv .top{display:flex;justify-content:space-between;align-items:center}
+.sv .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--ac) 12%,var(--bg));color:var(--ac);border:1px solid color-mix(in srgb,var(--ac) 30%,transparent);transition:transform .5s cubic-bezier(.2,.8,.2,1),background .4s,color .4s}
+.sv:hover .ic{transform:rotate(-8deg) scale(1.08);background:var(--ac);color:var(--ink)}
+.sv .ic svg{width:24px;height:24px}
+.sv .n{font:.7rem var(--fm);color:var(--mu)}
+.sv h3{font:700 1.2rem/1.25 var(--fh);letter-spacing:-.01em}
+.sv p{color:var(--mu);font-size:.88rem;line-height:1.6}
+.sv ul{list-style:none;display:grid;gap:6px;font-size:.84rem;margin-top:2px}
+.sv li{display:flex;gap:8px;align-items:flex-start}
+.sv li::before{content:"";flex:none;width:14px;height:14px;margin-top:4px;border-radius:4px;background:color-mix(in srgb,var(--ac) 18%,transparent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2388cc22' stroke-width='4'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/10px no-repeat}
+.sv .ft{margin-top:auto;padding-top:14px;border-top:1px dashed var(--ln);display:flex;justify-content:space-between;align-items:center;gap:8px;font:.68rem var(--fm);color:var(--mu)}
+.sv .ft b{color:var(--tx);font-weight:500}
+.sv .go{background:none;border:0;color:var(--ac);font:700 .7rem var(--fm);cursor:pointer;display:flex;gap:6px;align-items:center;padding:4px 0}
+.sv .go:hover span{transform:translateX(4px)}
+.sv .go span{transition:transform .3s}
+.models{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.mdl{padding:26px;border:1px solid var(--ln);border-radius:20px;background:linear-gradient(160deg,var(--pan),var(--bg2));display:grid;gap:8px;transition:.4s}
+.mdl:hover{border-color:var(--ac);transform:translateY(-4px)}
+.mdl.hot{border-color:var(--ac);background:linear-gradient(160deg,color-mix(in srgb,var(--ac) 10%,var(--pan)),var(--pan))}
+.mdl small{font:.66rem var(--fm);letter-spacing:.16em;color:var(--ac)}
+.mdl h3{font:700 1.3rem var(--fh)}
+.mdl p{color:var(--mu);font-size:.88rem}
+.mdl .tag{justify-self:start;font:.62rem var(--fm);padding:4px 10px;border-radius:99px;background:var(--ac);color:var(--ink);letter-spacing:.08em}
+
+/* ================= PROCESS ================= */
+.prc{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.prc .track{position:absolute;top:27px;left:28px;right:28px;height:2px;background:var(--ln);border-radius:2px;overflow:hidden}
+.prc .track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width 2.2s cubic-bezier(.2,.8,.2,1)}
+.prc.on .track i{width:100%}
+.st{position:relative;display:grid;gap:10px;align-content:start}
+.st .dot{width:56px;height:56px;border-radius:50%;border:2px solid var(--ln);background:var(--bg);display:grid;place-items:center;font:700 .82rem var(--fm);color:var(--mu);transition:all .5s;transition-delay:calc(var(--i) * 300ms + 200ms)}
+.prc.on .st .dot{border-color:var(--ac);color:var(--ink);background:var(--ac);box-shadow:0 0 0 7px color-mix(in srgb,var(--ac) 14%,transparent)}
+.st h3{font:700 1.05rem var(--fh);margin-top:8px}
+.st p{color:var(--mu);font-size:.84rem;line-height:1.55}
+.st small{font:.64rem var(--fm);color:var(--ac);letter-spacing:.1em}
+
+/* ================= STUDIO ================= */
+.sg{display:grid;grid-template-columns:340px 1fr;gap:20px;align-items:start}
+.cl,.ot{border:1px solid var(--ln);border-radius:22px;background:color-mix(in srgb,var(--pan) 94%,transparent);backdrop-filter:blur(6px)}
+.cl{padding:24px;display:grid;gap:18px;position:sticky;top:96px}
+label,.lbl{display:block;font:500 .64rem var(--fm);letter-spacing:.14em;color:var(--mu);margin-bottom:8px;text-transform:uppercase}
+input,textarea,select{width:100%;padding:13px 15px;background:var(--bg);border:1px solid var(--ln);border-radius:12px;color:var(--tx);font:inherit;font-size:.92rem;transition:.25s}
+input:focus,textarea:focus,select:focus{outline:0;border-color:var(--ac);box-shadow:0 0 0 4px color-mix(in srgb,var(--ac) 18%,transparent)}
+textarea{resize:vertical;min-height:90px}
+::placeholder{color:var(--mu);opacity:.6}
+.cp{display:flex;flex-wrap:wrap;gap:7px}
+.cp button,.md label{padding:7px 13px;border:1px solid var(--ln);border-radius:99px;background:var(--bg);color:var(--mu);font:500 .74rem var(--fh);cursor:pointer;transition:.25s;text-transform:none;letter-spacing:0;margin:0}
+.cp button:hover,.md label:hover{border-color:var(--ac);color:var(--tx)}
+.cp button.on{background:var(--ac);color:var(--ink);border-color:transparent}
+.md{display:flex;flex-wrap:wrap;gap:7px}
+.md input{position:absolute;opacity:0;width:0;height:0;padding:0;border:0}
+.md label{position:relative}
+.md label:has(input:checked){background:var(--ac);color:var(--ink);border-color:transparent}
+.md label:has(input:focus-visible){outline:2px solid var(--ac);outline-offset:2px}
+.ot{overflow:hidden;min-height:560px}
+.sm2{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--ln)}
+.sm2 div{flex:1;min-width:110px;padding:16px 18px;border-right:1px solid var(--ln);font:.64rem var(--fm);letter-spacing:.12em;color:var(--mu)}
+.sm2 div:last-child{border:0}
+.sm2 strong{display:block;font:700 1.8rem/1.1 var(--fh);color:var(--ac);letter-spacing:-.02em}
+.tb2{display:flex;gap:4px;padding:10px 12px;border-bottom:1px solid var(--ln);overflow-x:auto}
+.tb2 button{padding:9px 16px;border-radius:9px;border:0;background:none;color:var(--mu);font:500 .74rem var(--fm);cursor:pointer;white-space:nowrap;transition:.25s}
+.tb2 button:hover{color:var(--tx)}
+.tb2 button.on{background:var(--ac);color:var(--ink)}
+.pn{display:none;padding:20px;animation:fu .5s}
+.pn.on{display:block}
+@keyframes fu{from{opacity:0;transform:translateY(14px)}}
+.scx{overflow-x:auto}
+#erd{min-width:680px;width:100%;height:auto;display:block}
+.bx{animation:fi .6s ease both;animation-delay:var(--d)}
+@keyframes fi{from{opacity:0;transform:translateY(10px)}}
+.bx rect.b{fill:var(--bg);stroke:var(--ac2);stroke-opacity:.7}
+.bx.mod rect.b{stroke:var(--ac);stroke-dasharray:5 4}
+.bx rect.h{fill:color-mix(in srgb,var(--ac2) 22%,var(--bg))}
+.bx.mod rect.h{fill:color-mix(in srgb,var(--ac) 22%,var(--bg))}
+.bx text{font:500 12px var(--fm);fill:var(--tx)}
+.bx .t{font-weight:700;font-size:13px}
+.bx .y{fill:var(--mu);text-anchor:end;font-size:10px}
+.bx .k{fill:var(--ac)}.bx .f{fill:var(--ac2)}
+.lnk{fill:none;stroke:var(--ac2);stroke-width:1.6;stroke-opacity:.8;stroke-dasharray:1;stroke-dashoffset:1;animation:dw 1.2s ease forwards;animation-delay:var(--d)}
+@keyframes dw{to{stroke-dashoffset:0}}
+.pkt{fill:var(--ac);filter:drop-shadow(0 0 5px var(--ac))}
+pre{font:.78rem/1.75 var(--fm);white-space:pre;overflow-x:auto;color:var(--tx)}
+pre .cl-ln{display:block;opacity:0;animation:fi .4s ease forwards;animation-delay:var(--d)}
+.ck{color:var(--ac);font-style:normal}.cs{color:var(--ac2);font-style:normal}.cc{color:var(--mu);font-style:normal}.cv{color:var(--ac3);font-style:normal}
+.gt{display:grid;gap:14px}
+.gr{display:grid;grid-template-columns:190px 1fr 70px;gap:14px;align-items:center;font:.78rem var(--fm)}
+.gr span:last-child{color:var(--mu);text-align:right}
+.gb{height:16px;border-radius:5px;background:color-mix(in srgb,var(--ln) 60%,transparent);position:relative}
+.gb i{position:absolute;top:0;bottom:0;left:var(--l);width:0;border-radius:5px;background:var(--ac);animation:gw 1s ease forwards;animation-delay:var(--d)}
+@keyframes gw{to{width:var(--w)}}
+.nt{font:.72rem/1.6 var(--fm);color:var(--mu);margin-top:18px}
+.act{display:flex;gap:12px;padding:16px 20px;border-top:1px solid var(--ln);flex-wrap:wrap;align-items:center;justify-content:space-between}
+.act span{font:.72rem var(--fm);color:var(--mu)}
+
+/* ================= WORK ================= */
+.flt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:28px}
+.flt button{padding:9px 18px;border-radius:99px;border:1px solid var(--ln);background:var(--pan);color:var(--mu);font:500 .74rem var(--fm);cursor:pointer;transition:.3s}
+.flt button:hover{color:var(--tx);border-color:var(--ac)}
+.flt button.on{background:var(--ac);color:var(--ink);border-color:transparent}
+.flt button sup{opacity:.6;margin-left:3px}
+.wk{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.pj{grid-column:span 2;position:relative;border:1px solid var(--ln);border-radius:24px;background:var(--pan);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:border-color .4s,box-shadow .4s,opacity .45s,transform .45s}
+.pj.wide{grid-column:span 3}
+.pj.out{opacity:0;transform:scale(.94);pointer-events:none;position:absolute;visibility:hidden}
+.pj:hover{border-color:var(--ac);box-shadow:var(--sh)}
+.shot{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg2);border-bottom:1px solid var(--ln)}
+.shot svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.pj:hover .shot svg{transform:scale(1.05) translateY(-2%)}
+.shot .ov{position:absolute;inset:0;display:grid;place-items:center;background:color-mix(in srgb,var(--bg) 55%,transparent);opacity:0;transition:opacity .4s;backdrop-filter:blur(2px)}
+.shot .ov span{padding:12px 20px;border-radius:99px;background:var(--ac);color:var(--ink);font:700 .74rem var(--fm);transform:translateY(16px);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.pj:hover .ov{opacity:1}
+.pj:hover .ov span{transform:none}
+.pb{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pb small{font:.64rem var(--fm);color:var(--ac);letter-spacing:.14em}
+.pb h3{font:700 1.25rem/1.25 var(--fh);letter-spacing:-.01em}
+.pb p{color:var(--mu);font-size:.88rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font:.64rem var(--fm);padding:4px 10px;border-radius:99px;border:1px solid var(--ln);color:var(--mu)}
+/* mock svg */
+.m-bg{fill:var(--pan2)}.m-bar{fill:var(--bg)}.m-side{fill:color-mix(in srgb,var(--bg) 70%,var(--pan))}
+.m-ln{fill:var(--ln)}.m-mu{fill:color-mix(in srgb,var(--mu) 45%,transparent)}.m-ac{fill:var(--ac)}.m-ac2{fill:var(--ac2)}.m-ac3{fill:var(--ac3)}
+.m-card{fill:var(--pan);stroke:var(--ln)}
+.m-acs{fill:color-mix(in srgb,var(--ac) 20%,transparent)}.m-ac2s{fill:color-mix(in srgb,var(--ac2) 20%,transparent)}
+.m-txt{font:700 9px var(--fm);fill:var(--tx)}.m-sm{font:6px var(--fm);fill:var(--mu)}
+.m-gr{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.on .m-gr,.mdlg .m-gr{transform:none}
+.m-line{fill:none;stroke:var(--ac);stroke-width:2;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2s ease}
+.on .m-line,.mdlg .m-line{stroke-dashoffset:0}
+.m-pulse{animation:mp 2s ease-in-out infinite}
+@keyframes mp{50%{opacity:.35}}
+/* dialog */
+dialog{margin:auto;border:1px solid var(--ln);border-radius:26px;background:var(--pan);color:var(--tx);width:min(980px,calc(100vw - 32px));max-height:calc(100vh - 40px);padding:0;box-shadow:var(--sh);overflow:hidden}
+dialog[open]{animation:pop .55s cubic-bezier(.2,.8,.2,1)}
+dialog::backdrop{background:color-mix(in srgb,var(--bg) 75%,transparent);backdrop-filter:blur(8px)}
+@keyframes pop{from{opacity:0;transform:translateY(40px) scale(.96)}}
+.mdlg{display:grid;grid-template-columns:1.1fr 1fr;max-height:calc(100vh - 42px);overflow:auto}
+.mdlg .shot{aspect-ratio:auto;min-height:100%;border:0;border-right:1px solid var(--ln)}
+.mdlg .shot svg{position:relative;height:auto}
+.mdlg .shot .fr{padding:28px;display:grid;gap:16px;align-content:center;height:100%}
+.mdlg .shot .fr>div{border-radius:14px;overflow:hidden;border:1px solid var(--ln);box-shadow:var(--sh)}
+.mb{padding:34px 32px;display:grid;gap:18px;align-content:start}
+.mb h3{font:700 1.8rem/1.1 var(--fh);letter-spacing:-.03em}
+.mb h4{font:500 .66rem var(--fm);letter-spacing:.16em;color:var(--ac);margin-bottom:6px}
+.mb p{color:var(--mu);font-size:.92rem}
+.mb ul{list-style:none;display:grid;gap:6px;font-size:.9rem}
+.mb li::before{content:"✦ ";color:var(--ac);font-size:.7rem}
+.mb .bt{display:flex;gap:10px;flex-wrap:wrap}
+.x{position:absolute;top:14px;right:14px;z-index:5;width:42px;height:42px;border-radius:12px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);cursor:pointer;font-size:1.2rem;transition:.3s}
+.x:hover{background:var(--ac);color:var(--ink);transform:rotate(90deg)}
+
+/* ================= STACK ================= */
+.sk{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.skg{padding:24px;border:1px solid var(--ln);border-radius:22px;background:var(--pan);display:grid;gap:16px;align-content:start;transition:.4s}
+.skg:hover{border-color:color-mix(in srgb,var(--ac) 60%,var(--ln))}
+.skg h3{font:700 1.05rem var(--fh);display:flex;justify-content:space-between;align-items:center}
+.skg h3 small{font:.62rem var(--fm);color:var(--mu);letter-spacing:.1em}
+.sr{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center}
+.ring{position:relative;width:56px;height:56px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:5}
+.ring .bgc{stroke:var(--ln)}
+.ring .fgc{stroke:var(--ac);stroke-linecap:round;stroke-dasharray:163.4;stroke-dashoffset:163.4;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i) * 120ms)}
+.on .ring .fgc{stroke-dashoffset:var(--o)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 .7rem var(--fm)}
+.sr div:last-child{font-weight:600;font-size:.92rem;line-height:1.3}
+.sr div:last-child small{display:block;font:.66rem var(--fm);color:var(--mu);font-weight:400;margin-top:2px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tools span{padding:9px 16px;border:1px solid var(--ln);border-radius:12px;background:var(--pan);font:500 .78rem var(--fm);color:var(--mu);transition:.3s}
+.tools span:hover{color:var(--ink);background:var(--ac);border-color:transparent;transform:translateY(-3px) rotate(-2deg)}
+
+/* ================= EXPERIENCE ================= */
+.tl{position:relative;padding-left:46px}
+.tl::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;background:var(--ln)}
+.tl .fill{position:absolute;left:14px;top:6px;width:2px;height:0;background:linear-gradient(var(--ac),var(--ac2));transition:height .15s linear}
+.xp{position:relative;display:grid;grid-template-columns:200px 1fr;gap:30px;padding:0 0 54px}
+.xp::before{content:"";position:absolute;left:-40px;top:4px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--ac);box-shadow:0 0 0 6px color-mix(in srgb,var(--ac) 12%,transparent)}
+.xp small{color:var(--ac);font:.72rem var(--fm);letter-spacing:.14em}
+.xp .card{padding:26px 28px;border:1px solid var(--ln);border-radius:20px;background:var(--pan);transition:.4s}
+.xp .card:hover{border-color:var(--ac);transform:translateX(6px)}
+.xp h3{font:700 1.4rem var(--fh);letter-spacing:-.02em}
+.xp .o{color:var(--mu);margin-bottom:14px;font-size:.9rem}
+.xp ul{list-style:none;display:grid;gap:7px;color:var(--mu);font-size:.9rem}
+.xp li::before{content:"✦ ";color:var(--ac);font-size:.65rem}
+.xp .tags{margin-top:16px}
+
+/* ================= FAQ ================= */
+.fq{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.acc{display:grid;gap:10px}
+.qa{border:1px solid var(--ln);border-radius:18px;background:var(--pan);overflow:hidden;transition:border-color .3s}
+.qa.open{border-color:var(--ac)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;background:none;border:0;color:var(--tx);font:600 1rem var(--fh);text-align:left;cursor:pointer}
+.qa button i{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--ln);display:grid;place-items:center;font-style:normal;transition:.4s}
+.qa.open button i{transform:rotate(45deg);background:var(--ac);color:var(--ink);border-color:transparent}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1)}
+.qa.open .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden}
+.qa .ans p{padding:0 22px 22px;color:var(--mu);font-size:.92rem}
+
+/* ================= CTA + CONTACT ================= */
+.big-cta{position:relative;border-radius:32px;padding:clamp(40px,7vw,90px);background:var(--ac);color:var(--ink);overflow:hidden;text-align:center}
+.big-cta h2{margin:0 auto 18px;color:var(--ink);font-size:clamp(2.2rem,6vw,4.6rem)}
+.big-cta p{max-width:560px;margin:0 auto 30px;opacity:.75;font-size:1.05rem}
+.big-cta .btn{background:var(--ink);color:var(--ac);border-color:transparent}
+.big-cta .btn::after{background:var(--bg)}
+.big-cta .btn:hover{color:var(--tx)}
+.big-cta .orbs span{position:absolute;border-radius:50%;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);animation:sp 30s linear infinite}
+.co{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start}
+.co>div>p{color:var(--mu);margin-bottom:22px}
+.ci{display:grid;gap:10px}
+.ci a{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--ln);border-radius:16px;background:var(--pan);font-size:.92rem;transition:.35s;word-break:break-all}
+.ci a:hover{border-color:var(--ac);transform:translateX(8px)}
+.ci i{font-style:normal;color:var(--ac);flex:none;width:42px;height:42px;border:1px solid var(--ln);border-radius:12px;display:grid;place-items:center;transition:.35s}
+.ci a:hover i{background:var(--ac);color:var(--ink)}
+.ci i svg{width:18px;height:18px}
+.ci small{display:block;font:.58rem var(--fm);letter-spacing:.18em;color:var(--mu)}
+.hrs{margin-top:20px;padding:18px;border:1px dashed var(--ln);border-radius:16px;font:.74rem/1.7 var(--fm);color:var(--mu)}
+.hrs b{color:var(--tx);font-weight:500}
+#clock{color:var(--ac)}
+form{background:var(--pan);border:1px solid var(--ln);border-radius:24px;padding:32px;display:grid;gap:16px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fld{position:relative}
+.fld .err{display:none;font:.66rem var(--fm);color:#ff7a7a;margin-top:6px}
+.fld.bad input,.fld.bad textarea{border-color:#ff7a7a}
+.fld.bad .err{display:block}
+#fs{font-size:.84rem;min-height:1.3em;color:var(--mu)}
+.att{display:none;padding:10px 14px;border:1px dashed var(--ac);border-radius:12px;font:.72rem var(--fm);color:var(--ac)}
+.att.on{display:block;animation:fu .5s}
+.fb{width:100%;padding:17px}
+.fn{font-size:.72rem;color:var(--mu);text-align:center}
+
+/* ================= FOOTER & FLOATERS ================= */
+footer{position:relative;z-index:2;border-top:1px solid var(--ln);padding:60px 0 30px;background:var(--bg2);overflow:hidden}
+.fbig{font:700 clamp(3rem,13vw,11rem)/.85 var(--fh);letter-spacing:-.07em;color:transparent;-webkit-text-stroke:1px color-mix(in srgb,var(--tx) 22%,transparent);white-space:nowrap;margin-bottom:40px;transition:color .6s}
+.fbig:hover{color:var(--ac);-webkit-text-stroke-color:var(--ac)}
+.fg{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;font:.76rem var(--fm);color:var(--mu)}
+.fg nav{position:static;display:flex;gap:18px;flex-wrap:wrap;background:none;border:0;transform:none}
+.fg a:hover{color:var(--ac)}
+.fl{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:90;display:flex;gap:8px;align-items:center}
+.fl button,.fl a{height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--ln);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);color:var(--tx);font:700 .7rem var(--fm);cursor:pointer;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:.35s}
+.fl button:hover,.fl a:hover{border-color:var(--ac);color:var(--ac)}
+#totop{width:44px;padding:0;opacity:0;transform:translateY(20px);pointer-events:none;position:relative}
+#totop.show{opacity:1;transform:none;pointer-events:auto}
+#totop svg{position:absolute;inset:-1px;width:44px;height:44px;transform:rotate(-90deg)}
+#totop circle{fill:none;stroke:var(--ac);stroke-width:2;stroke-dasharray:132;stroke-dashoffset:132}
+.wa{background:#22c55e!important;color:#04230f!important;border-color:transparent!important}
+.toast{position:fixed;left:50%;bottom:24px;z-index:150;transform:translate(-50%,120px);padding:12px 18px;border-radius:12px;background:var(--tx);color:var(--bg);font:500 .8rem var(--fm);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.toast.on{transform:translate(-50%,0)}
+
+/* ================= CHAT ASSISTANT ================= */
+.fl .cbt{order:9;width:56px;height:56px;padding:0;border-radius:50%;background:var(--ac);color:var(--ink);border-color:transparent;position:relative;box-shadow:0 12px 36px color-mix(in srgb,var(--ac) 40%,transparent)}
+.fl .cbt:hover{color:var(--ink);transform:scale(1.07)}
+.cbt svg{width:24px;height:24px;transition:transform .4s,opacity .3s;grid-area:1/1}
+.cbt .ic-x{opacity:0;transform:rotate(-90deg) scale(.5)}
+.chat-open .cbt .ic-c{opacity:0;transform:rotate(90deg) scale(.5)}
+.chat-open .cbt .ic-x{opacity:1;transform:none}
+.cbt .bdg{position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;border-radius:99px;background:#ef4444;color:#fff;font:700 .62rem var(--fm);display:grid;place-items:center;border:2px solid var(--bg);transform:scale(0);transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.cbt .bdg.on{transform:scale(1)}
+.cbt::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--ac);animation:cring 2.4s ease-out infinite;pointer-events:none}
+.chat-open .cbt::before{display:none}
+@keyframes cring{from{transform:scale(1);opacity:.7}to{transform:scale(1.6);opacity:0}}
+.tease{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:91;max-width:250px;padding:13px 16px;border-radius:16px 16px 4px 16px;background:var(--pan);border:1px solid var(--ln);box-shadow:var(--sh);font-size:.86rem;line-height:1.5;cursor:pointer;opacity:0;transform:translateY(14px) scale(.95);pointer-events:none;transition:.45s cubic-bezier(.2,.8,.2,1)}
+.tease.on{opacity:1;transform:none;pointer-events:auto}
+.tease b{color:var(--ac)}
+.tease i{position:absolute;top:6px;right:9px;font-style:normal;color:var(--mu);font-size:.8rem}
+.chat-open .fl{z-index:106}
+#chat{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:105;width:min(390px,calc(100vw - 32px));height:min(620px,calc(100vh - 120px));height:min(620px,calc(100dvh - 120px));display:flex;flex-direction:column;border:1px solid var(--ln);border-radius:24px;background:var(--pan);box-shadow:var(--sh),0 0 0 1px color-mix(in srgb,var(--ac) 8%,transparent);overflow:hidden;transform-origin:bottom right;opacity:0;transform:translateY(20px) scale(.9);pointer-events:none;visibility:hidden;transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1),visibility 0s .5s}
+.chat-open #chat{opacity:1;transform:none;pointer-events:auto;visibility:visible;transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.ch-hd{display:flex;align-items:center;gap:12px;padding:16px 18px;background:linear-gradient(120deg,color-mix(in srgb,var(--ac) 16%,var(--pan)),var(--pan));border-bottom:1px solid var(--ln)}
+.ch-av{position:relative;flex:none;width:44px;height:44px;border-radius:14px;background:var(--ac);color:var(--ink);display:grid;place-items:center;font:800 .9rem var(--fh);overflow:hidden}
+.ch-av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ch-av::after{content:"";position:absolute;right:-1px;bottom:-1px;width:12px;height:12px;border-radius:50%;background:#22c55e;border:2px solid var(--pan)}
+.ch-hd h4{font:700 .98rem var(--fh);line-height:1.2}
+.ch-hd p{font:.66rem var(--fm);color:var(--mu)}
+.ch-hd p b{color:#22c55e;font-weight:500}
+.ch-hd .ch-tools{margin-left:auto;display:flex;gap:6px}
+.ch-hd button{width:34px;height:34px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--mu);cursor:pointer;display:grid;place-items:center;transition:.3s}
+.ch-hd button:hover{color:var(--ac);border-color:var(--ac)}
+.ch-hd button svg{width:16px;height:16px}
+.ch-body{flex:1;overflow-y:auto;padding:18px 16px 8px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth;overscroll-behavior:contain}
+.ch-body::-webkit-scrollbar{width:6px}.ch-body::-webkit-scrollbar-thumb{background:var(--ln);border-radius:6px}
+.ch-day{align-self:center;font:.6rem var(--fm);letter-spacing:.14em;color:var(--mu);padding:4px 10px;border:1px solid var(--ln);border-radius:99px}
+.msg{max-width:86%;padding:11px 14px;font-size:.88rem;line-height:1.55;border-radius:18px;animation:msgin .45s cubic-bezier(.2,.8,.2,1) both;word-wrap:break-word}
+@keyframes msgin{from{opacity:0;transform:translateY(12px) scale(.96)}}
+.msg.bot{align-self:flex-start;background:var(--bg);border:1px solid var(--ln);border-bottom-left-radius:5px}
+.msg.me{align-self:flex-end;background:var(--ac);color:var(--ink);border-bottom-right-radius:5px;font-weight:500}
+.msg b{color:var(--ac)}.msg.me b{color:inherit}
+.msg ul{margin:6px 0 2px 16px;display:grid;gap:3px}
+.msg a{color:var(--ac2);text-decoration:underline;text-underline-offset:3px}
+.msg small{display:block;margin-top:4px;font:.6rem var(--fm);opacity:.55}
+.acts{display:flex;flex-wrap:wrap;gap:6px;align-self:flex-start;max-width:95%;animation:msgin .45s .1s cubic-bezier(.2,.8,.2,1) both}
+.acts button,.acts a{padding:7px 12px;border-radius:99px;border:1px solid color-mix(in srgb,var(--ac) 45%,var(--ln));background:color-mix(in srgb,var(--ac) 8%,transparent);color:var(--tx);font:500 .76rem var(--fb);cursor:pointer;transition:.25s;text-decoration:none}
+.acts button:hover,.acts a:hover{background:var(--ac);color:var(--ink);border-color:transparent;transform:translateY(-2px)}
+.acts .wa-b{background:#22c55e;color:#04230f;border-color:transparent;font-weight:700}
+.typing{align-self:flex-start;display:flex;gap:4px;padding:14px 16px;background:var(--bg);border:1px solid var(--ln);border-radius:18px;border-bottom-left-radius:5px;animation:msgin .3s both}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--mu);animation:tdot 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tdot{30%{transform:translateY(-5px);background:var(--ac)}}
+.ch-ft{padding:10px 12px 12px;border-top:1px solid var(--ln);background:var(--pan)}
+.ch-in{display:flex;gap:8px;align-items:flex-end}
+.ch-in textarea{flex:1;min-height:44px;max-height:110px;resize:none;padding:11px 14px;border-radius:14px;font-size:.88rem;line-height:1.45}
+.ch-in button{flex:none;width:44px;height:44px;border-radius:14px;border:0;background:var(--ac);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:.3s}
+.ch-in button:hover{transform:scale(1.06) rotate(-8deg)}
+.ch-in button:disabled{opacity:.4;transform:none;cursor:default}
+.ch-in button svg{width:18px;height:18px}
+.ch-note{margin-top:7px;text-align:center;font:.58rem var(--fm);color:var(--mu);letter-spacing:.04em}
+@media(max-width:600px){
+  #chat{right:0;left:0;bottom:0;width:100%;height:100%;height:100dvh;border-radius:0;border:0}
+  .chat-open .fl>*:not(.cbt){display:none}
+  .chat-open .fl .cbt{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:14px;width:38px;height:38px;box-shadow:none}
+  .chat-open .ch-hd{padding-right:64px}
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:1100px){
+  .lk{display:none}.burger{display:block}.nr .hire{display:none}
+  .svc{grid-template-columns:1fr 1fr}.sk{grid-template-columns:1fr 1fr}
+  .prc{grid-template-columns:repeat(3,1fr);row-gap:40px}.prc .track{display:none}
+  .wk{grid-template-columns:1fr 1fr}.pj,.pj.wide{grid-column:span 1}
+}
+@media(max-width:900px){
+  .hg,.sg,.co,.ab,.fq,.mdlg{grid-template-columns:1fr}
+  .hg{gap:70px}.stage{width:min(380px,78vw)}
+  .cl{position:static}.models{grid-template-columns:1fr}
+  .xp{grid-template-columns:1fr;gap:12px}
+  .mdlg .shot{border-right:0;border-bottom:1px solid var(--ln)}
+  .gr{grid-template-columns:120px 1fr 56px}
+  .sts{grid-template-columns:repeat(2,auto)}
+  .scr{display:none}
+}
+@media(max-width:600px){
+  section{padding:84px 0}.w{padding:0 16px}.ni{padding:12px 16px}
+  .svc,.sk,.wk,.f2,.vals{grid-template-columns:1fr}
+  .prc{grid-template-columns:1fr 1fr}
+  form{padding:22px}.sm2 div{min-width:50%}
+  .fc1{left:-4%}.fc2{right:-4%}.fc3{display:none}
+  .mb{padding:26px 20px}
+  .fl .lbl-t{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  #ld{display:none}.rv,.hx,h1 .ml>span,.wrd>span{opacity:1;transform:none}
+  .bx,pre .cl-ln{opacity:1}.lnk{stroke-dashoffset:0}.gb i{width:var(--w)}
+  .m-gr{transform:none}.m-line{stroke-dashoffset:0}.ring .fgc{stroke-dashoffset:var(--o)}
+  .prc .track i{width:100%}
+}
 </style>
 </head>
 <body>
-<a class="skip" href="#about">Skip to content</a>
+<div id="ld" aria-hidden="true"><div class="ldi"><b>IH</b><div class="ldbar"><i id="ldb"></i></div><span id="ldn">LOADING 0%</span></div></div>
+<div class="cur-dot" id="cd"></div><div class="cur-ring" id="cr"></div>
+<div class="grid-bg"></div><div class="blob b1" data-p=".12"></div><div class="blob b2" data-p="-.08"></div><div class="blob b3" data-p=".05"></div><div class="noise"></div>
 <div id="bar"></div>
 
-<nav id="nav">
-  <div class="wrap nav-in">
-    <a href="#home" class="logo">Inzamam<span>.</span></a>
-    <div class="links">
-      <a href="#about">About</a><a href="#work">Work</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
-    </div>
-    <div style="display:flex;gap:10px;align-items:center">
-      <a href="InzamamCV.pdf" download class="btn btn-ghost btn-sm nav-cta"><i class="fas fa-download"></i> CV</a>
-      <a href="#contact" class="btn btn-neon btn-sm nav-cta">Hire me</a>
-      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
-    </div>
-  </div>
-  <div class="drawer" id="drawer">
-    <a href="#about">About</a><a href="#work">Work</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
-    <a href="InzamamCV.pdf" download style="color:var(--neon);border:0">Download CV</a>
-  </div>
-</nav>
+<nav id="nav" aria-label="Main"><div class="ni">
+  <a href="#top" class="logo" aria-label="Inzamam Ul Haq, home"><i>IH</i>inzamam<b>.dev</b></a>
+  <div class="lk" id="lk"><span class="pill-bg" id="pbg"></span><a href="#services">SERVICES</a><a href="#process">PROCESS</a><a href="#studio">STUDIO</a><a href="#work">WORK</a><a href="#stack">STACK</a><a href="#experience">EXPERIENCE</a><a href="#faq">FAQ</a></div>
+  <div class="nr"><a href="#contact" class="btn pr sm mag hire">Hire me <span class="ar">→</span></a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><span></span><span></span></button></div>
+</div></nav>
+<div id="mm" aria-label="Mobile menu">
+  <a href="#services"><small>01</small>Services</a><a href="#process"><small>02</small>Process</a><a href="#studio"><small>03</small>Blueprint Studio</a><a href="#work"><small>04</small>Work</a><a href="#stack"><small>05</small>Stack</a><a href="#experience"><small>06</small>Experience</a><a href="#contact"><small>07</small>Contact</a>
+  <div class="mmf">inzamammalick501@gmail.com · +92 334-6081794</div>
+</div>
 
-<header class="hero" id="home">
-  <div class="wrap">
-    <div class="hero-copy">
-      <div class="role in"><span><span id="typed">Full Stack Developer</span><i class="cur"></i></span></div>
-      <h1 class="in">Inzamam Ul Haq</h1>
-      <p class="lead in">I build business software with Laravel and Vue.js: point of sale, hospital and inventory systems that teams use every day.</p>
-      <div class="chips in"><span>Laravel</span><span>Vue.js</span><span>Inertia.js</span><span>MySQL</span><span>REST APIs</span></div>
-      <div class="cta in">
-        <a href="#work" class="btn btn-neon">View my work</a>
-        <a href="#contact" class="btn btn-ghost">Contact me</a>
-      </div>
-      <div class="facts in">
-        <div><strong data-n="4.5" data-s="+">4.5+</strong><span>Years of experience</span></div>
-        <div><strong data-n="25" data-s="+">25+</strong><span>Projects delivered</span></div>
-        <div><strong data-n="15" data-s="+">15+</strong><span>Clients served</span></div>
-      </div>
+<!-- ================= HERO ================= -->
+<header id="top"><div class="w"><div class="hg">
+  <div>
+    <div class="badge hx" style="--d:.05s"><i></i>Available for new projects · Remote worldwide</div>
+    <div class="hi hx" style="--d:.1s">// Hi, I'm Inzamam Ul Haq</div>
+    <h1><span class="ml"><span style="--d:.15s">Full Stack</span></span><span class="ml"><span style="--d:.28s" class="stroke">Developer</span> <span style="--d:.4s" class="serif">&amp; builder</span></span></h1>
+    <p class="ty hx" style="--d:.5s">&gt; I build <b id="ty">Laravel backends</b><i class="caret"></i></p>
+    <p class="lead hx" style="--d:.6s">I design and ship <strong>complete web systems</strong>: database, API, admin panels and polished Vue.js screens. 4.5+ years turning business workflows into fast, reliable software with <strong>Laravel, Vue.js and Inertia.js</strong>.</p>
+    <div class="cta hx" style="--d:.7s"><a href="#contact" class="btn pr mag">Start a project <span class="ar">→</span></a><a href="#work" class="btn mag">See my work</a></div>
+    <div class="sts hx" style="--d:.8s">
+      <div><strong><span data-n="4.5">0</span><sup>+</sup></strong>YEARS</div>
+      <div><strong><span data-n="25">0</span><sup>+</sup></strong>PROJECTS</div>
+      <div><strong><span data-n="15">0</span><sup>+</sup></strong>CLIENTS</div>
+      <div><strong><span data-n="24">0</span><sup>h</sup></strong>REPLY TIME</div>
+    </div>
+    <div class="so hx" style="--d:.9s">
+      <a href="https://github.com/inzamammalick501" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg></a>
+      <a href="https://www.linkedin.com/in/inzamam-malick-b8053a246/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></svg></a>
+      <a href="https://www.facebook.com/malick.inzamamulhaq" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6c0-.9.6-1 1-1h3V1h-4C10.3 1 9.5 3.7 9.5 5.5V8H7v4h2.5v11h4.5V12h3.3l.5-4z"/></svg></a>
+      <a href="https://www.instagram.com/inzamam976/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+      <a href="https://wa.me/923346081794" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.3c-.1.2-.3.3-.1.6.1.3.7 1.1 1.4 1.8 1 .9 1.8 1.2 2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
     </div>
   </div>
-  <div class="photo in">
-    <img src="protfolio.jpeg" alt="Portrait of Inzamam Ul Haq" onerror="this.outerHTML='<div class=ph>IH</div>'">
-    <div class="now"><small><i></i> Open to new projects</small><p>Web Developer based in Faisalabad, Pakistan.</p></div>
-    <div class="code" aria-hidden="true">
-      <div class="bar2"><i></i><i></i><i></i><span>OrderController.php</span></div>
-      <div class="body"><span class="ln" style="--i:0"><span class="c">// create order, notify kitchen</span></span><span class="ln" style="--i:1"><span class="v">$order</span> = Order::<span class="f">create</span>(<span class="v">$data</span>);</span><span class="ln" style="--i:2"><span class="f">broadcast</span>(<span class="k">new</span> OrderPlaced(<span class="v">$order</span>));</span><span class="ln" style="--i:3"><span class="k">return</span> Inertia::<span class="f">render</span>(<span class="s">'Orders/Show'</span>);</span><span class="ln ok" style="--i:4">200 OK  42ms</span></div>
+
+  <div class="stage hx" style="--d:.35s" id="stage">
+    <div class="rg r1"><span class="chip">Laravel</span><span class="chip b">Vue.js</span><span class="chip l">MySQL</span><span class="chip r">PHP</span></div>
+    <div class="rg r2"><span class="chip">Inertia.js</span><span class="chip b">REST API</span></div>
+    <div class="por" id="por">
+      <div class="sk"></div>
+      <!-- Put your photo at images/me.jpg (square, at least 800×800). Until then a monogram shows. -->
+      <img id="pic" src="images/me.jpg" alt="Portrait of Inzamam Ul Haq" width="800" height="800" decoding="async" fetchpriority="high">
+      <div class="mono">IH<small>INZAMAM UL HAQ</small></div>
     </div>
+    <div class="fc fc1"><b>✓ Deployed</b><br><span style="color:var(--mu)">hospital-erp · v2.4</span></div>
+    <div class="fc fc2"><span class="k">public function</span> <span class="s">ship</span>()<br>&nbsp;&nbsp;<span style="color:var(--mu)">// clean, tested</span></div>
+    <div class="fc fc3"><b>98</b> <span style="color:var(--mu)">Lighthouse perf</span></div>
   </div>
+</div></div>
+<a href="#about" class="scr" aria-label="Scroll down"><i></i>SCROLL</a>
 </header>
 
-<div class="strip"><div class="wrap"><ul>
-  <li>Laravel</li><li>PHP</li><li>Vue.js</li><li>Inertia.js</li><li>JavaScript</li><li>MySQL</li><li>Tailwind CSS</li><li>REST APIs</li>
-</ul></div></div>
+<div class="mq" aria-hidden="true"><div class="mqt" id="mq1"></div></div>
 
-<section id="about">
-  <div class="wrap">
-    <div class="head"><h2>About me</h2><p>Practical software for the people who run clinics, shops, kitchens and warehouses.</p></div>
-    <div class="about">
-      <div>
-        <p>I'm a Full Stack Developer with 4.5+ years of experience building web applications with Laravel, Vue.js and Inertia.js. I work across the whole stack: database design, APIs, business logic and the screens people use all day.</p>
-        <p>Most of my work is operational software such as POS, hospital management and inventory systems. These systems handle real money, real stock and real patients, so I focus on accuracy, speed and clear workflows.</p>
-        <p>I write clean, maintainable code and explain technical decisions in plain language, so clients always know what is being built and why.</p>
-        <div class="pillars">
-          <div><i class="fas fa-bullseye"></i><h3>Business first</h3><p>I start from how your team works, then choose the technology.</p></div>
-          <div><i class="fas fa-code-branch"></i><h3>Maintainable code</h3><p>Structured, readable and ready for the next developer.</p></div>
-          <div><i class="fas fa-comments"></i><h3>Clear communication</h3><p>Regular updates, honest timelines, no surprises.</p></div>
-        </div>
-      </div>
-      <dl class="glance">
-        <div><dt>Experience</dt><dd>4.5+ years</dd></div>
-        <div><dt>Focus</dt><dd>Laravel, Vue.js, Inertia.js</dd></div>
-        <div><dt>Industries</dt><dd>Healthcare, retail, hospitality, textile</dd></div>
-        <div><dt>Delivered</dt><dd>25+ projects for 15+ clients</dd></div>
-        <div><dt>Languages</dt><dd>English, Urdu</dd></div>
-        <div><dt>Location</dt><dd>Faisalabad, Pakistan</dd></div>
-        <div><dt>Works with</dt><dd>Clients in Pakistan and worldwide</dd></div>
-        <div><dt>Reply time</dt><dd>Within 24 hours</dd></div>
-        <div><dt>Status</dt><dd>Open to new projects</dd></div>
-      </dl>
+<!-- ================= ABOUT ================= -->
+<section id="about"><div class="w ab">
+  <div>
+    <span class="lab rv">ABOUT ME</span>
+    <p class="big" id="abt">I'm a full stack developer from <em>Faisalabad, Pakistan</em>. I help businesses replace spreadsheets, paper and slow legacy tools with custom software that their teams actually enjoy using. I care about clean architecture, honest timelines and code the next developer can read.</p>
+    <div class="cta rv" style="margin-top:30px;--i:2"><a href="#services" class="btn sm">What I offer <span class="ar">→</span></a><a href="#contact" class="btn sm">Let's talk</a></div>
+  </div>
+  <div class="vals" id="vals"></div>
+</div></section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" style="padding-top:40px"><div class="w">
+  <div class="hd"><div><span class="lab rv">SERVICES</span><h2 class="split">Everything you need to <span class="serif">launch</span> and <em>grow</em> your system</h2></div></div>
+  <p class="sub rv">From the first database table to the last pixel. Pick a single service or hand me the whole build.</p>
+  <div class="svc" id="svc"></div>
+  <div class="models" id="models"></div>
+</div></section>
+
+<!-- ================= PROCESS ================= -->
+<section id="process" style="padding-top:40px"><div class="w">
+  <span class="lab rv">HOW I WORK</span><h2 class="split">A clear process, <em>no surprises</em></h2>
+  <p class="sub rv">You always know what's being built, what's done and what's next. Weekly demos, shared progress and direct contact with me.</p>
+  <div class="prc rv" id="prc"><div class="track"><i></i></div></div>
+</div></section>
+
+<!-- ================= STUDIO ================= -->
+<section id="studio" style="padding-top:40px"><div class="w">
+  <span class="lab rv">LIVE · BLUEPRINT STUDIO</span><h2 class="split">Describe your system. <em>Watch it get architected.</em></h2>
+  <p class="sub rv">Type what your software should manage. The studio sketches the database, Laravel routes, Vue screens and a rough timeline, then you can send it straight to me.</p>
+  <div class="sg rv"><div class="cl">
+    <div><label for="pn">Project name</label><input id="pn" value="Pharmacy POS"></div>
+    <div><span class="lbl">Quick start</span><div class="cp" id="pre"></div></div>
+    <div><label for="en">What does it manage? (comma separated)</label><textarea id="en" placeholder="Patients, Doctors, Appointments"></textarea></div>
+    <div><span class="lbl">Modules</span><div class="md" id="md"></div></div></div>
+  <div class="ot"><div class="sm2" id="sm"></div>
+    <div class="tb2" id="tb2" role="tablist"><button data-p="0" class="on" role="tab">DATABASE</button><button data-p="1" role="tab">ROUTES</button><button data-p="2" role="tab">SCREENS</button><button data-p="3" role="tab">TIMELINE</button></div>
+    <div class="pn on" id="p0"><div class="scx"><svg id="erd" role="img" aria-label="Generated database diagram"></svg></div></div>
+    <div class="pn" id="p1"><pre id="rt"></pre></div><div class="pn" id="p2"><pre id="scr"></pre></div>
+    <div class="pn" id="p3"><div class="gt" id="gt"></div><p class="nt">Rough estimate for planning only. A real timeline comes after a short discovery call.</p></div>
+    <div class="act"><span id="ac">Edit anything on the left, the blueprint updates live.</span><button class="btn pr sm" id="snd" type="button">Send this blueprint <span class="ar">→</span></button></div></div></div>
+</div></section>
+
+<!-- ================= WORK ================= -->
+<section id="work" style="padding-top:40px"><div class="w">
+  <div class="hd"><div><span class="lab rv">SELECTED WORK</span><h2 class="split">Systems I've built for <em>real businesses</em></h2></div></div>
+  <p class="sub rv">Click any project for the full case study. POS projects can also be opened as a live blueprint.</p>
+  <div class="flt rv" id="flt"></div>
+  <div class="wk" id="wk"></div>
+</div></section>
+
+<dialog id="dlg" aria-labelledby="dlgt"><button class="x" id="dlx" aria-label="Close">✕</button><div class="mdlg" id="dlb"></div></dialog>
+
+<div class="mq alt" aria-hidden="true"><div class="mqt" id="mq2"></div></div>
+
+<!-- ================= STACK ================= -->
+<section id="stack"><div class="w">
+  <span class="lab rv">THE STACK</span><h2 class="split">From the <span class="serif">browser</span> to the <em>database</em></h2>
+  <p class="sub rv">A focused, battle-tested toolkit. I go deep instead of wide, so every layer of your app is built with confidence.</p>
+  <div class="sk" id="sk"></div>
+  <div class="tools" id="tools"></div>
+</div></section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" style="padding-top:40px"><div class="w">
+  <span class="lab rv">EXPERIENCE</span><h2 class="split">Where I've worked and <em>studied</em></h2>
+  <div class="tl" id="tl"><div class="fill" id="tlf"></div>
+    <div class="xp rv"><small>2022 — PRESENT</small><div class="card"><h3>Full Stack Web Developer</h3><div class="o">Faisalabad, Pakistan · Full-time &amp; freelance</div><ul><li>Built a Pharmacy POS with batch/expiry tracking, receipts and real-time sales</li><li>Led development of a multi-module Hospital Management System (OPD, OT, lab, inventory)</li><li>Built a Textile Inventory Management System with live stock levels</li><li>Delivered a Restaurant POS with a real-time kitchen display</li><li>Implemented secure third-party API integrations and role-based access</li><li>Optimized slow queries and N+1 issues on live production systems</li></ul><div class="tags"><span>Laravel</span><span>Vue.js</span><span>Inertia.js</span><span>MySQL</span><span>WebSockets</span></div></div></div>
+    <div class="xp rv"><small>2021 — 2022</small><div class="card"><h3>Freelance &amp; Personal Projects</h3><div class="o">Remote</div><ul><li>Built websites and small business tools for local clients</li><li>Moved from plain PHP to Laravel and component-based Vue.js</li><li>Learned deployment, Git workflows and production debugging</li></ul><div class="tags"><span>PHP</span><span>Laravel</span><span>Bootstrap</span><span>jQuery</span></div></div></div>
+    <div class="xp rv"><small>2020 — 2022</small><div class="card"><h3>Associate Degree in Information Technology</h3><div class="o">Government College University Faisalabad (GCUF)</div><ul><li>Software development, databases and web technologies</li><li>Advanced programming, algorithms and system design</li></ul></div></div>
+  </div>
+</div></section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" style="padding-top:40px"><div class="w fq">
+  <div><span class="lab rv">FAQ</span><h2 class="split">Questions clients <em>usually ask</em></h2><p class="sub rv" style="margin-bottom:24px">Don't see yours? Send me a message, I reply within a day.</p><a href="#contact" class="btn sm rv">Ask a question <span class="ar">→</span></a></div>
+  <div class="acc" id="acc"></div>
+</div></section>
+
+<!-- ================= CTA ================= -->
+<section style="padding:20px 0 60px"><div class="w"><div class="big-cta rv rv-s">
+  <div class="orbs" aria-hidden="true"><span style="width:520px;height:520px;left:-200px;top:-260px"></span><span style="width:380px;height:380px;right:-140px;bottom:-200px;animation-direction:reverse"></span></div>
+  <h2 style="position:relative">Let's build something <span class="serif">great</span> together.</h2>
+  <p style="position:relative">Tell me about your idea. You'll get a clear plan, an honest estimate and a developer who cares about the result.</p>
+  <a href="#contact" class="btn mag" style="position:relative">Start your project <span class="ar">→</span></a>
+</div></div></section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" style="padding-top:40px"><div class="w">
+  <span class="lab rv">CONTACT</span><h2 class="split">Have a project <em>in mind?</em></h2>
+  <div class="co"><div class="rv rv-l"><p>Tell me what you need built and I'll reply with next steps within 24 hours. Used the Blueprint Studio? Your blueprint is attached automatically.</p>
+    <div class="ci">
+      <a href="mailto:inzamammalick501@gmail.com"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 7 10-7"/></svg></i><div><small>EMAIL</small>inzamammalick501@gmail.com</div></a>
+      <a href="tel:+923346081794"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></i><div><small>PHONE</small>+92 334-6081794</div></a>
+      <a href="https://wa.me/923346081794" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 01-12.4 7.4L3 21l2.1-5.4A8.5 8.5 0 1121 11.5z"/></svg></i><div><small>WHATSAPP</small>Chat with me instantly</div></a>
+    </div>
+    <div class="hrs"><b>Location</b> Faisalabad, Pakistan (PKT, UTC+5)<br><b>My local time</b> <span id="clock">--:--</span><br><b>Works with</b> clients in any time zone</div>
+    <button class="btn sm" id="cpy" type="button" style="margin-top:16px">Copy email</button></div>
+  <form id="form" novalidate class="rv rv-r">
+    <div class="f2"><div class="fld"><label for="n">Your name</label><input id="n" placeholder="John Smith" autocomplete="name"><span class="err">Please enter your name</span></div><div class="fld"><label for="e">Your email</label><input id="e" type="email" placeholder="you@company.com" autocomplete="email"><span class="err">Please enter a valid email</span></div></div>
+    <div class="f2"><div class="fld"><label for="sv">Service</label><select id="sv"><option value="">Choose a service…</option></select></div><div class="fld"><label for="bg">Budget range</label><select id="bg"><option value="">Prefer not to say</option><option>Under $1,000</option><option>$1,000 – $3,000</option><option>$3,000 – $8,000</option><option>$8,000+</option></select></div></div>
+    <div class="fld"><label for="s">Subject</label><input id="s" placeholder="What is this about?"></div>
+    <div class="fld"><label for="m">Message</label><textarea id="m" placeholder="Tell me about your project, timeline and goals..."></textarea><span class="err">Message should be at least 10 characters</span></div>
+    <div class="att" id="att"></div><p id="fs" role="status" aria-live="polite"></p>
+    <button class="btn pr fb" type="submit">Send message <span class="ar">→</span></button><p class="fn">This opens your email app with the message ready to send.</p>
+  </form></div>
+</div></section>
+
+<footer><div class="w">
+  <div class="fbig" aria-hidden="true">LET'S BUILD</div>
+  <div class="fg"><span>© <span id="yr">2026</span> Inzamam Ul Haq · Faisalabad, Pakistan</span>
+    <nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Work</a><a href="#studio">Studio</a><a href="#contact">Contact</a><a href="https://github.com/inzamammalick501" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/inzamam-malick-b8053a246/" target="_blank" rel="noopener">LinkedIn</a></nav>
+    <span>Built with care · Laravel ♥ Vue</span></div>
+</div></footer>
+
+<div class="fl"><button id="cbt" class="cbt" aria-label="Open chat" aria-expanded="false" aria-controls="chat"><svg class="ic-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 01-11.6 7.1L3 21l1.9-6.4A8 8 0 1121 12z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg><svg class="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="bdg" id="cbdg">1</span></button><button id="thb" aria-label="Change color theme"></button><a href="https://wa.me/923346081794" class="wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><span>WA<span class="lbl-t"> · CHAT</span></span></a><button id="totop" aria-label="Back to top"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="21" id="ttc"/></svg>↑</button></div>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- ================= CHAT ASSISTANT ================= -->
+<div class="tease" id="tease" role="button" tabindex="0"><i id="teasex" aria-label="Dismiss">✕</i>👋 Hi! I'm <b>Inzamam's assistant</b>. Need a website or system? Ask me anything.</div>
+<section id="chat" role="dialog" aria-label="Chat with Inzamam's assistant" aria-modal="false" style="padding:0">
+  <div class="ch-hd">
+    <div class="ch-av" id="chav">IH</div>
+    <div><h4>Inzamam's Assistant</h4><p><b>● Online</b> · replies instantly</p></div>
+    <div class="ch-tools">
+      <button type="button" id="chrs" aria-label="Restart chat" title="Restart chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 109-9 9.5 9.5 0 00-6.7 2.8L3 8"/><path d="M3 3v5h5"/></svg></button>
+      <button type="button" id="chwa" aria-label="Continue on WhatsApp" title="Continue on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.3c-.1.2-.3.3-.1.6.1.3.7 1.1 1.4 1.8 1 .9 1.8 1.2 2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></button>
     </div>
   </div>
-</section>
-
-<section id="work" style="padding-top:0">
-  <div class="wrap">
-    <div class="head"><h2>Selected work</h2><p>Four systems built for pharmacies, restaurants, hospitals and textile businesses.</p></div>
-    <div class="work">
-      <article class="item"><div class="cat"><i class="fas fa-pills"></i> Point of sale</div><div><h3>Pharmacy POS system</h3><p>Sales tracking, inventory management, customer records and receipt generation in one system.</p><p class="for"><b>Built for:</b> pharmacies that need fast billing and tight control over expiring stock.</p><ul class="feat"><li>Barcode-ready billing and receipts</li><li>Stock alerts and batch tracking</li><li>Daily sales and profit reports</li></ul></div><div class="stack"><span>Laravel</span><span>Vue.js</span><span>MySQL</span></div></article>
-      <article class="item"><div class="cat"><i class="fas fa-utensils"></i> Point of sale</div><div><h3>Restaurant POS system</h3><p>Table management, order tracking, menu customization and a real-time kitchen display.</p><p class="for"><b>Built for:</b> restaurants where the floor and the kitchen need to stay in sync.</p><ul class="feat"><li>Live order sync with the kitchen</li><li>Table and bill management</li><li>Menu and pricing control</li></ul></div><div class="stack"><span>Laravel</span><span>Vue.js</span><span>WebSockets</span></div></article>
-      <article class="item"><div class="cat"><i class="fas fa-hospital"></i> Enterprise</div><div><h3>Hospital management system</h3><p>Modules for OPD, operation theatre, inventory and lab, with custom reports and responsive screens.</p><p class="for"><b>Built for:</b> hospitals that want patient, lab and theatre records in one place.</p><ul class="feat"><li>Role-based access for staff</li><li>Patient, lab and OT workflows</li><li>Custom printable reports</li></ul></div><div class="stack"><span>Laravel</span><span>Vue.js</span><span>MySQL</span></div></article>
-      <article class="item"><div class="cat"><i class="fas fa-boxes-stacked"></i> Enterprise</div><div><h3>Textile inventory system</h3><p>Stock tracking, supplier management, fabric categories and live inventory updates.</p><p class="for"><b>Built for:</b> textile businesses managing many fabrics, suppliers and purchases.</p><ul class="feat"><li>Fabric and category tracking</li><li>Supplier records and purchases</li><li>Real-time stock levels</li></ul></div><div class="stack"><span>Laravel</span><span>Vue.js</span><span>MySQL</span></div></article>
-    </div>
-  </div>
-</section>
-
-<section id="services" style="padding-top:0">
-  <div class="wrap">
-    <div class="head"><h2>How I can help</h2><p>From the first database schema to support after launch.</p></div>
-    <div class="svc">
-      <div class="s"><i class="fas fa-laptop-code"></i><div><h3>Web application development</h3><p>Custom Laravel and Vue.js applications, from simple sites to complex business systems.</p></div></div>
-      <div class="s"><i class="fas fa-mobile-screen"></i><div><h3>Responsive interfaces</h3><p>Screens that work well on every device, built with Tailwind CSS and Bootstrap.</p></div></div>
-      <div class="s"><i class="fas fa-plug"></i><div><h3>API development and integration</h3><p>Secure, documented RESTful APIs and third-party service integrations.</p></div></div>
-      <div class="s"><i class="fas fa-database"></i><div><h3>Database design</h3><p>Schemas that protect data integrity and stay fast as your data grows.</p></div></div>
-      <div class="s"><i class="fas fa-gauge-high"></i><div><h3>Performance optimization</h3><p>I find bottlenecks in existing applications and fix them.</p></div></div>
-      <div class="s"><i class="fas fa-headset"></i><div><h3>Support and maintenance</h3><p>Reliable fixes and updates after launch so your system keeps running.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="process" style="padding-top:0">
-  <div class="wrap">
-    <div class="head"><h2>How a project runs</h2><p>A simple four-step process so you always know what happens next.</p></div>
-    <div class="steps">
-      <div><span>1</span><h3>Discover</h3><p>We agree on goals, users, features and a realistic timeline.</p></div>
-      <div><span>2</span><h3>Design</h3><p>I plan the database, workflows and screens before writing code.</p></div>
-      <div><span>3</span><h3>Build</h3><p>Development in small milestones, with demos you can review.</p></div>
-      <div><span>4</span><h3>Launch and support</h3><p>Deployment, training notes and ongoing fixes and updates.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="engage" style="padding-top:0">
-  <div class="wrap">
-    <div class="head"><h2>Ways to work together</h2><p>Pick the arrangement that fits your project and budget.</p></div>
-    <div class="eng">
-      <div><i class="fas fa-diagram-project"></i><h3>Fixed-scope project</h3><p>A defined system delivered against an agreed scope and timeline.</p><ul><li>Written feature list</li><li>Milestone-based delivery</li><li>Handover and documentation</li></ul></div>
-      <div><i class="fas fa-user-clock"></i><h3>Monthly engagement</h3><p>Ongoing development time for products that keep growing.</p><ul><li>Dedicated weekly hours</li><li>Flexible priorities</li><li>Regular progress updates</li></ul></div>
-      <div><i class="fas fa-screwdriver-wrench"></i><h3>Support and maintenance</h3><p>Keep a live system stable, secure and up to date.</p><ul><li>Bug fixes and updates</li><li>Performance checks</li><li>Quick response on issues</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section id="skills" class="skills">
-  <div class="wrap">
-    <div class="head"><h2>Tools I work with</h2><p>Full stack, from the database to the browser.</p></div>
-    <div class="sk">
-      <div><h3><i class="fas fa-server"></i> Backend</h3><ul><li>Laravel and PHP</li><li>REST APIs and authentication</li><li>MySQL and query optimization</li><li>Role-based access control</li><li>Queues, jobs and WebSockets</li><li>Git and GitHub</li></ul></div>
-      <div><h3><i class="fas fa-window-maximize"></i> Frontend</h3><ul><li>Vue.js</li><li>Inertia.js</li><li>JavaScript and jQuery</li><li>HTML5 and CSS3</li></ul></div>
-      <div><h3><i class="fas fa-swatchbook"></i> Interface</h3><ul><li>Tailwind CSS</li><li>Bootstrap</li><li>Responsive design</li><li>Reports and dashboards</li><li>Printable receipts and invoices</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="wrap">
-    <div class="head"><h2>Experience and education</h2><p>Where I have worked and studied.</p></div>
-    <div class="xp">
-      <div class="when">2022 to present<small>Current role</small></div>
-      <div><h3>Web Developer</h3><div class="org">Faisalabad, Pakistan</div>
-        <ul>
-          <li>Designed and built a Pharmacy POS system with real-time features</li>
-          <li>Led development of a Hospital Management System with multiple modules</li>
-          <li>Built a Textile Inventory Management System for stock control</li>
-          <li>Worked with cross-functional teams on user-centered solutions</li>
-          <li>Implemented secure API integrations for third-party services</li>
-          <li>Optimized database queries and application performance on live systems</li>
-          <li>Reviewed code and documented features so teams can maintain them</li>
-        </ul></div>
-    </div>
-    <div class="xp">
-      <div class="when">2020 to 2022<small>GCUF</small></div>
-      <div><h3>Associate Degree in Information Technology</h3><div class="org">GCUF</div>
-        <ul><li>Software development, database systems and web technologies</li><li>Coursework in advanced programming, algorithms and system design</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section id="faq" style="padding-top:0">
-  <div class="wrap">
-    <div class="head"><h2>Questions clients ask</h2><p>Quick answers before we talk.</p></div>
-    <div class="faq">
-      <details><summary>How long does a project take?</summary><p>It depends on scope. A focused module can take a few weeks, and a full system such as a POS or hospital platform is usually planned in milestones over a few months. You get a realistic timeline after the discovery call.</p></details>
-      <details><summary>Can you work on my existing Laravel project?</summary><p>Yes. I can add features, fix bugs, upgrade versions and improve slow queries in an existing Laravel or Vue.js codebase.</p></details>
-      <details><summary>Do you provide support after launch?</summary><p>Yes. I offer fixes and updates after deployment, either as needed or as an ongoing maintenance arrangement.</p></details>
-      <details><summary>How do we communicate during the project?</summary><p>You get regular progress updates and demos at each milestone. I am reachable by email, phone and WhatsApp, and I reply within 24 hours.</p></details>
-      <details><summary>Do you work with clients outside Pakistan?</summary><p>Yes. I work remotely with clients in different time zones and communicate in English and Urdu.</p></details>
-    </div>
-  </div>
-</section>
-
-<section id="contact" style="padding-top:0">
-  <div class="wrap contact">
-    <div>
-      <h2>Have a project in mind?</h2>
-      <p>Tell me what you need built and I will reply with next steps within 24 hours.</p>
-      <a class="mail" href="mailto:inzamammalick501@gmail.com">inzamammalick501@gmail.com</a>
-      <div class="det">
-        <div><i class="fas fa-phone"></i><a href="tel:+923346081794">+92 334-6081794</a></div>
-        <div><i class="fab fa-whatsapp"></i><a href="https://wa.me/923346081794" target="_blank" rel="noopener">Message on WhatsApp</a></div>
-        <div><i class="fas fa-location-dot"></i><span>Faisalabad, Pakistan</span></div>
-      </div>
-      <div class="social">
-        <a href="https://www.linkedin.com/in/inzamam-malick-b8053a246/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/inzamammalick501" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.facebook.com/malick.inzamamulhaq" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/inzamam976/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      </div>
-    </div>
-    <form id="form" novalidate>
-      <div class="f2">
-        <div><label for="n">Your name</label><input id="n" name="from_name" autocomplete="name" required></div>
-        <div><label for="e">Your email</label><input id="e" name="from_email" type="email" autocomplete="email" required></div>
-      </div>
-      <div class="f2">
-        <div><label for="s">Subject</label><input id="s" name="subject"></div>
-        <div><label for="t">Project type</label>
-          <select id="t">
-            <optgroup label="Business systems">
-              <option>Custom web application</option><option>Admin dashboard or panel</option><option>ERP or accounting system</option><option>CRM or lead management</option><option>HR and payroll system</option><option>School or college management</option>
-            </optgroup>
-            <optgroup label="Retail and hospitality">
-              <option>Pharmacy POS</option><option>Restaurant POS</option><option>Retail or shop POS</option><option>Inventory or warehouse system</option><option>E-commerce store</option>
-            </optgroup>
-            <optgroup label="Healthcare">
-              <option>Hospital management system</option><option>Clinic or appointment booking</option><option>Lab management system</option>
-            </optgroup>
-            <optgroup label="Technical work">
-              <option>SaaS or multi-tenant platform</option><option>REST API or mobile app backend</option><option>Third-party integration (payment, SMS, email)</option><option>Reports and dashboards</option><option>Laravel upgrade or migration</option><option>Performance optimization</option><option>Bug fixes and maintenance</option>
-            </optgroup>
-            <option>Other</option>
-          </select></div>
-      </div>
-      <div><label for="m">Message</label><textarea id="m" name="message" required></textarea></div>
-      <div class="hp" aria-hidden="true"><label for="hp">Leave this empty</label><input id="hp" tabindex="-1" autocomplete="off"></div>
-      <p class="fstatus" id="fstatus" role="status" aria-live="polite"></p>
-      <button class="btn btn-neon" type="submit" id="send">Send message</button>
+  <div class="ch-body" id="chb" aria-live="polite"></div>
+  <div class="ch-ft">
+    <form class="ch-in" id="chf" style="padding:0;border:0;background:none;border-radius:0;display:flex">
+      <textarea id="chi" rows="1" placeholder="Type a message…" aria-label="Your message" maxlength="600"></textarea>
+      <button type="submit" id="chs" aria-label="Send" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></button>
     </form>
+    <div class="ch-note">Automated assistant · Inzamam personally reviews every project request</div>
   </div>
 </section>
 
-<footer><div class="wrap foot"><span class="logo">Inzamam<span style="color:var(--neon)">.</span></span><span>© <span id="yr">2026</span> Inzamam Ul Haq. All rights reserved.</span></div></footer>
-<button class="top" id="top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
-
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
 <script>
-const nav=document.getElementById('nav'),secs=[...document.querySelectorAll('section[id]')],links=document.querySelectorAll('.links a'),topBtn=document.getElementById('top');
-addEventListener('scroll',()=>{
-  nav.classList.toggle('solid',scrollY>30);
-  topBtn.classList.toggle('show',scrollY>700);
-  let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-180)cur=s.id});
-  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
-},{passive:true});
-topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
-const b=document.getElementById('burger'),d=document.getElementById('drawer');
-b.addEventListener('click',()=>{const o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);b.querySelector('i').className=o?'fas fa-times':'fas fa-bars'});
-d.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{d.classList.remove('open');b.querySelector('i').className='fas fa-bars'}));
-document.getElementById('yr').textContent=new Date().getFullYear();
+const $=i=>document.getElementById(i),$$=(s,r=document)=>[...r.querySelectorAll(s)],R=document.documentElement,B=document.body;
+const rd=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+$('yr').textContent=new Date().getFullYear();
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)};
+const IC={
+ web:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/>',
+ pos:'<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 6h6M9 10h1M12 10h1M15 10h0M9 14h1M12 14h1M9 18h6"/>',
+ erp:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/>',
+ api:'<path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/>',
+ vue:'<path d="M2 4h4.5L12 13l5.5-9H22L12 21z"/><path d="M7 4l5 8 5-8"/>',
+ db:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+ rt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+ ops:'<path d="M7 18a5 5 0 01-.6-10A6 6 0 0118 9a4.5 4.5 0 01-1 9z"/><path d="M12 12v6M9 15l3-3 3 3"/>',
+ code:'<path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>',
+ shield:'<path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+ chat:'<path d="M21 12a8 8 0 01-11.6 7.1L3 21l1.9-6.4A8 8 0 1121 12z"/>',
+ rocket:'<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M9 13l2 2M14.5 4.5C17 2 22 2 22 2s0 5-2.5 7.5L13 16l-5-5z"/>'
+};
+const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
 
-/* ===== animations ===== */
-const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const bar=document.getElementById('bar');
-addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
-if(!reduce){
-  /* typing roles */
-  const tEl=document.getElementById('typed'),roles=['Full Stack Developer','Laravel Developer','Vue.js Developer','API Developer'];
-  let ri=0,ci=0,del=false;
-  (function tick(){const w=roles[ri];tEl.textContent=w.slice(0,ci);
-    if(!del&&ci<w.length){ci++;setTimeout(tick,70)}
-    else if(!del){del=true;setTimeout(tick,1700)}
-    else if(ci>0){ci--;setTimeout(tick,35)}
-    else{del=false;ri=(ri+1)%roles.length;setTimeout(tick,300)}})();
-  /* count-up numbers */
-  document.querySelectorAll('[data-n]').forEach(el=>{
-    const n=+el.dataset.n,sfx=el.dataset.s||'',dec=el.dataset.n.includes('.')?1:0,t0=performance.now()+700;
-    (function f(t){const p=Math.min(Math.max((t-t0)/1400,0),1),e=1-Math.pow(1-p,3);el.textContent=(n*e).toFixed(dec)+sfx;if(p<1)requestAnimationFrame(f)})(performance.now());
-  });
-  /* tech marquee */
-  const mq=document.querySelector('.strip ul');if(mq)mq.innerHTML+=mq.innerHTML;
-  /* reveal on scroll */
-  if('IntersectionObserver' in window){
-    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);setTimeout(()=>{e.target.style.transitionDelay=''},1000)}}),{threshold:.12});
-    document.querySelectorAll('.head,.item,.s,.steps>div,.eng>div,.sk>div,.xp,.pillars>div,.glance,.faq details,.contact>*').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
-  }
+/* ===== loader ===== */
+(function(){const ld=$('ld');if(rd){ld.remove();B.classList.add('ready');return}let p=0;const t0=performance.now();
+ const iv=setInterval(()=>{p=Math.min(100,Math.round((performance.now()-t0)/9));$('ldb').style.width=p+'%';$('ldn').textContent='LOADING '+p+'%';if(p>=100){clearInterval(iv);ld.classList.add('done');setTimeout(()=>B.classList.add('ready'),250);setTimeout(()=>ld.remove(),1200)}},30)})();
+
+/* ===== portrait image handling ===== */
+(function(){const p=$('por'),im=$('pic');const ok=()=>p.classList.add('ok'),no=()=>p.classList.add('no');
+ if(im.complete){im.naturalWidth?ok():no()}else{im.addEventListener('load',ok);im.addEventListener('error',no)}})();
+
+/* ===== themes ===== */
+const TH=['graphite','blueprint','gold','paper'];let ti=0;try{ti=Math.max(0,TH.indexOf(localStorage.getItem('t')))}catch(e){}
+const setT=i=>{ti=i;R.dataset.t=TH[i];$('thb').textContent='◐ '+TH[i].toUpperCase();try{localStorage.setItem('t',TH[i])}catch(e){}};
+setT(ti);$('thb').onclick=()=>{setT((ti+1)%TH.length);toast('Theme: '+TH[ti])};
+
+/* ===== typing ===== */
+if(!rd){const t=$('ty'),w=['Laravel backends','Vue.js interfaces','POS & ERP systems','secure REST APIs','real-time dashboards','MySQL schemas that scale'];let i=0,c=w[0].length,d=1;
+ setTimeout(function k(){const s=w[i];t.textContent=s.slice(0,c);if(!d&&c<s.length){c++;setTimeout(k,70)}else if(!d){d=1;setTimeout(k,1700)}else if(c>0){c--;setTimeout(k,30)}else{d=0;i=(i+1)%w.length;setTimeout(k,300)}},2600)}
+
+/* ===== marquees ===== */
+const MQ1=['Laravel','Vue.js','Inertia.js','MySQL','REST APIs','Tailwind CSS','WebSockets','PHP 8','Sanctum','Eloquent','Vite','Git'];
+const MQ2=['Custom Web Apps','POS Systems','ERP Software','Admin Dashboards','API Integrations','Inventory Systems','Hospital Management','Performance Tuning'];
+const mqFill=(el,a)=>{const h=a.map(x=>`<span>${x}</span>`).join('');el.innerHTML=h+h};mqFill($('mq1'),MQ1);mqFill($('mq2'),MQ2);
+
+/* ===== about ===== */
+(function(){const p=$('abt');p.innerHTML=p.innerHTML.replace(/(<em>.*?<\/em>)|([^\s<]+)/g,(m,em)=>em?em:`<span class="w1">${m}</span>`)})();
+const VALS=[['code','Clean, maintainable code','Laravel best practices, tests where they matter and docs your next dev will thank you for.'],['chat','Clear communication','Weekly demos, quick replies and plain-English updates. No black boxes.'],['shield','Secure by default','Validation, role-based access, protected APIs and safe data handling from day one.'],['rocket','Built for performance','Indexed queries, caching and lean frontends that stay fast as your data grows.']];
+$('vals').innerHTML=VALS.map((v,i)=>`<div class="val rv" style="--i:${i}"><i>${ico(v[0])}</i><h3>${v[1]}</h3><p>${v[2]}</p></div>`).join('');
+
+/* ===== services ===== */
+const SV=[
+ ['web','Custom Web Applications','Tailor-made Laravel + Vue.js apps built around how your business actually works.',['Requirement analysis & scope','Role-based dashboards & admin panel','Responsive on every device','Full source code & documentation'],'4–12 weeks'],
+ ['pos','POS & Billing Systems','Fast point-of-sale for pharmacies, restaurants and retail with receipts and stock built in.',['Barcode-ready billing & receipts','Batch, expiry & low-stock alerts','Daily sales & profit reports','Multi-user with cashier roles'],'3–8 weeks'],
+ ['erp','ERP & Management Systems','Multi-module systems for hospitals, inventory, HR and operations, all in one place.',['Modular architecture','Custom workflows & approvals','Printable reports & exports','Audit trails & permissions'],'6–16 weeks'],
+ ['api','REST API Development','Secure, versioned APIs for mobile apps, partners and third-party integrations.',['Sanctum / token authentication','Payment, SMS & email integrations','Rate limiting & validation','Postman docs for your team'],'1–4 weeks'],
+ ['vue','Vue.js & Inertia Frontends','Smooth single-page experiences without the complexity of a separate SPA.',['Reusable component library','Tailwind CSS styling','Forms, tables, filters & charts','Pixel-careful UI from Figma'],'2–6 weeks'],
+ ['db','Database Design & Optimization','Schemas that scale and queries that stay fast as your data grows.',['ERD & normalized schema design','Indexing & slow-query fixes','N+1 detection & eager loading','Safe migrations & data imports'],'1–3 weeks'],
+ ['rt','Real-time Features','Live updates without refreshing: dashboards, notifications and kitchen displays.',['WebSockets / broadcasting','Live dashboards & counters','Instant notifications','Queue workers & background jobs'],'1–3 weeks'],
+ ['ops','Deployment & Maintenance','Your app live, secure and looked after long after launch.',['VPS / cPanel deployment & SSL','Backups & monitoring','Bug fixes & Laravel upgrades','Monthly support plans'],'Ongoing']
+];
+$('svc').innerHTML=SV.map((s,i)=>`<article class="sv rv tilt" style="--i:${i%4}"><div class="top"><div class="ic">${ico(s[0])}</div><span class="n">0${i+1}</span></div><h3>${s[1]}</h3><p>${s[2]}</p><ul>${s[3].map(x=>`<li>${x}</li>`).join('')}</ul><div class="ft"><span>Typical: <b>${s[4]}</b></span><button class="go" type="button" data-s="${i}">Discuss <span>→</span></button></div></article>`).join('');
+$('sv').insertAdjacentHTML('beforeend',SV.map(s=>`<option>${s[1]}</option>`).join('')+'<option>Something else</option>');
+$('svc').onclick=e=>{const b=e.target.closest('.go');if(!b)return;const s=SV[+b.dataset.s];$('sv').value=s[1];$('s').value=s[1]+' inquiry';$('contact').scrollIntoView({behavior:'smooth'});setTimeout(()=>$('n').focus({preventScroll:true}),900)};
+const MD=[['FIXED SCOPE','Project-based','A clearly defined build with milestones, a fixed scope and a delivery date. Best for new systems.',0],['MOST POPULAR','Dedicated monthly','A set number of hours each month for ongoing features, improvements and priority support.',1],['FLEXIBLE','Hourly support','Bug fixes, small features, audits or a second pair of eyes on your Laravel codebase.',0]];
+$('models').innerHTML=MD.map((m,i)=>`<div class="mdl rv${m[3]?' hot':''}" style="--i:${i}">${m[3]?'<span class="tag">RECOMMENDED</span>':''}<small>${m[0]}</small><h3>${m[1]}</h3><p>${m[2]}</p></div>`).join('');
+
+/* ===== process ===== */
+const PS=[['Discover','DAY 1–3','A call to understand your goals, users and workflow. I write down scope and priorities.'],['Design','WEEK 1','Database diagram, screen flow and a clear estimate you approve before code starts.'],['Build','SPRINTS','Weekly sprints with a live staging link so you see progress, not promises.'],['Test','QA','Feature tests, real-data checks and your feedback rounds before anything goes live.'],['Launch','GO LIVE','Deployment, SSL, backups and a smooth handover with training for your team.'],['Support','ONGOING','Bug fixes, improvements and upgrades so your system keeps working for you.']];
+$('prc').insertAdjacentHTML('beforeend',PS.map((p,i)=>`<div class="st" style="--i:${i}"><div class="dot">0${i+1}</div><small>${p[1]}</small><h3>${p[0]}</h3><p>${p[2]}</p></div>`).join(''));
+
+/* ===== split headings ===== */
+$$('.split').forEach(h=>{let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.append(t);return}const s=document.createElement('span');s.className='wrd';s.innerHTML=`<span style="--i:${i++}">${t}</span>`;f.append(s)});c.replaceWith(f)}else walk(c)})};walk(h);h.classList.add('rv-w')});
+
+/* ===== blueprint generator ===== */
+const MODS=[['auth','Auth and roles'],['bill','Billing'],['inv','Stock tracking'],['rep','Reports'],['rt','Real-time'],['api','REST API'],['notif','Notifications']];
+const PRE=[['Pharmacy POS','Medicines, Batches, Sales, Customers, Suppliers',['auth','bill','inv','rep']],['Restaurant POS','Tables, Menu Items, Orders, Kitchen Tickets, Customers',['auth','bill','rt','rep']],['Hospital system','Patients, Doctors, Appointments, Lab Tests, Invoices',['auth','rep','notif','api']],['Textile inventory','Fabrics, Suppliers, Purchases, Categories',['auth','inv','rep','rt']],['Music platform','Tracks, Artists, Playlists, Downloads, Users',['auth','api','rep']]];
+let mods=new Set(),last='',tmr;
+const cap=w=>w?w[0].toUpperCase()+w.slice(1):w,sing=w=>{w=w.trim();return /ies$/i.test(w)?w.replace(/ies$/i,'y'):/(ch|sh|ss|x)es$/i.test(w)?w.replace(/es$/i,''):/ss$/i.test(w)?w:w.replace(/s$/i,'')},snake=s=>s.trim().toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,''),plural=w=>/s$/i.test(w)?w:/y$/i.test(w)?w.replace(/y$/i,'ies'):w+'s',pas=s=>s.split(/\s+/).map(cap).join('').replace(/[^A-Za-z0-9]/g,'');
+const MASTER=/customer|patient|client|supplier|table|categor|medicine|product|item|fabric|doctor|staff|employee|student|member|user|artist|track/i,TRANS=/sale|order|invoice|bill|purchase|appointment|booking|visit|ticket|movement|test|payment|batch|enrol|download|playlist/i,PARTY=/customer|patient|client|supplier|doctor|member|student/i;
+function colsFor(g){const l=g.toLowerCase();
+ if(/customer|patient|client|supplier|doctor|staff|employee|student|member|user|artist/.test(l))return['name','phone','email'];
+ if(/medicine|product|item|fabric|dish|menu/.test(l))return['name','sku','price','stock'];
+ if(/track/.test(l))return['title','duration','plays'];if(/playlist/.test(l))return['name','is_public'];if(/download/.test(l))return['format','size','downloaded_at'];
+ if(/sale|order|invoice|bill|purchase|payment/.test(l))return['number','total','status','placed_at'];
+ if(/appointment|booking|visit|enrol/.test(l))return['scheduled_at','status','notes'];
+ if(/batch/.test(l))return['batch_no','qty','expires_at'];if(/ticket/.test(l))return['status','station','fired_at'];
+ if(/test/.test(l))return['name','result','status'];if(/movement/.test(l))return['qty','type','reason'];
+ if(/table/.test(l))return['label','seats','status'];if(/categor/.test(l))return['name','slug'];return['name','status','notes']}
+const mk=(tb,sg,cols,fks,m)=>({tb,sg,sgs:snake(sg),cls:pas(sg),cols,fks,m});
+function build(){
+ const raw=$('en').value.split(',').map(s=>s.trim()).filter(Boolean).slice(0,7);
+ const T=raw.map(r=>{const g=sing(r);return mk(snake(plural(r)),g,colsFor(g),[],0)});
+ T.forEach((t,i)=>{if(!TRANS.test(t.sg)&&MASTER.test(t.sg))return;const pm=T.slice(0,i).reverse().find(x=>MASTER.test(x.sg)&&!TRANS.test(x.sg))||T[0];if(pm&&pm!==t)t.fks.push(pm);if(/sale|order|invoice|bill|purchase/i.test(t.sg)){const p2=T.find(x=>PARTY.test(x.sg)&&x!==t&&x!==pm);if(p2)t.fks.push(p2)}});
+ const X=[],has=re=>T.some(t=>re.test(t.sg));
+ if(T.length){
+  if(mods.has('auth')&&!has(/^user$/i)){const r=mk('roles','role',['name','permissions'],[],1);X.push(r,mk('users','user',['name','email','password'],[r],1))}
+  let inv=T.find(t=>/invoice|bill/i.test(t.sg));
+  if(mods.has('bill')){if(!inv){inv=mk('invoices','invoice',['number','total','status','paid_at'],[T.find(t=>/sale|order|purchase/i.test(t.sg))||T[0]],1);X.push(inv)}X.push(mk('payments','payment',['amount','method','paid_at'],[inv],1))}
+  if(mods.has('inv')&&!has(/movement/i))X.push(mk('stock_movements','stock movement',['qty','type','reason'],[T.find(t=>/medicine|product|item|fabric/i.test(t.sg))||T[0]],1));
+  if(mods.has('notif'))X.push(mk('notifications','notification',['type','data','read_at'],X.filter(x=>x.tb==='users'),1))}
+ const all=T.concat(X).slice(0,11);return{T,X,all}}
+const tyc=c=>c==='id'?'pk':/_id$/.test(c)?'fk':/price|total|qty|stock|amount|seats|plays|size|duration/.test(c)?'decimal':/_at$/.test(c)?'timestamp':/^is_/.test(c)?'boolean':/notes|data|permissions|result/.test(c)?'text':c==='timestamps'?'':'string';
+const BW=210,RH=21,GX=56,GY=44;
+function erd(all){if(!all.length){$('erd').innerHTML='';return}
+ const cn=Math.min(4,all.length),bs=all.map((t,i)=>{const rows=['id',...t.cols,...t.fks.map(f=>f.sgs+'_id'),'timestamps'];return{t,rows,h:38+rows.length*RH+8,c:i%cn,r:Math.floor(i/cn)}});
+ const rh=[];bs.forEach(b=>rh[b.r]=Math.max(rh[b.r]||0,b.h));const ro=[];let y=10;rh.forEach((h,i)=>{ro[i]=y;y+=h+GY});
+ bs.forEach(b=>{b.x=10+b.c*(BW+GX);b.y=ro[b.r]});const W=cn*BW+(cn-1)*GX+20,H=y-GY+10,by=new Map(bs.map(b=>[b.t,b]));
+ let ln='',bx='',k=0;
+ bs.forEach(a=>a.t.fks.forEach(f=>{const b=by.get(f);if(!b)return;let p;const ac={x:a.x+BW/2,y:a.y+a.h/2},bc={x:b.x+BW/2,y:b.y+b.h/2};
+  if(a.r===b.r){const rt=bc.x>ac.x,x1=rt?a.x+BW:a.x,x2=rt?b.x:b.x+BW,y1=a.y+19,y2=b.y+19,m=(x1+x2)/2;p=`M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}`}
+  else{const dn=bc.y>ac.y,x1=ac.x,x2=bc.x,y1=dn?a.y+a.h:a.y,y2=dn?b.y:b.y+b.h,m=(y1+y2)/2;p=`M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2}`}
+  ln+=`<path class="lnk" pathLength="1" d="${p}" style="--d:${.4+k*.12}s"/>`+(rd?'':`<circle class="pkt" r="3.5"><animateMotion dur="${3+k%3}s" repeatCount="indefinite" path="${p}"/></circle>`);k++}));
+ bs.forEach((b,i)=>{bx+=`<g class="bx${b.t.m?' mod':''}" style="--d:${i*.08}s"><rect class="b" x="${b.x}" y="${b.y}" width="${BW}" height="${b.h}" rx="10"/><rect class="h" x="${b.x}" y="${b.y}" width="${BW}" height="34" rx="10"/><text class="t" x="${b.x+14}" y="${b.y+22}">${b.t.tb}</text>`+b.rows.map((r,j)=>{const t=tyc(r);return`<text class="${t==='pk'?'k':t==='fk'?'f':''}" x="${b.x+14}" y="${b.y+54+j*RH}">${r}</text><text class="y" x="${b.x+BW-12}" y="${b.y+54+j*RH}">${t==='pk'?'bigint':t}</text>`}).join('')+'</g>'});
+ $('erd').setAttribute('viewBox',`0 0 ${W} ${H}`);$('erd').innerHTML=ln+bx}
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const hl=t=>esc(t).replace(/(\/\/.*)|('[^'\n]*')|\b(Route|function|new|broadcast)\b|(\w+Controller)/g,(m,c,s,k)=>`<i class="${c?'cc':s?'cs':k?'ck':'cv'}">${m}</i>`);
+const lines=(el,a,hlf)=>{el.innerHTML=a.map((l,i)=>`<span class="cl-ln" style="--d:${i*.045}s">${hlf?hl(l):esc(l)}</span>`).join('')};
+function render(){const{T,all}=build();erd(all);
+ if(!T.length){['rt','scr'].forEach(i=>$(i).innerHTML='');$('sm').innerHTML='';$('gt').innerHTML='<p class="nt">Type what your system manages on the left, for example “Patients, Doctors, Appointments”.</p>';last='';$('att').classList.remove('on');return}
+ const R1=['// routes/web.php',"Route::middleware('auth')->group(function () {","    Route::get('/', DashboardController::class);"];
+ T.forEach(t=>R1.push(`    Route::resource('${t.tb}', ${t.cls}Controller::class);`));
+ const tr=T.find(t=>/sale|order|invoice|purchase/i.test(t.sg))||T[0];let rc=T.length*7+1;
+ if(mods.has('auth')){R1.push("    Route::post('/logout', [AuthController::class, 'logout']);");rc+=3}
+ if(mods.has('bill')){R1.push(`    Route::post('/${tr.tb}/{${tr.sgs}}/checkout', [${tr.cls}Controller::class, 'checkout']);`,`    Route::get('/${tr.tb}/{${tr.sgs}}/receipt', [${tr.cls}Controller::class, 'receipt']);`);rc+=3}
+ if(mods.has('inv')){R1.push("    Route::get('/stock/low', [StockController::class, 'low']);");rc+=2}
+ if(mods.has('rep')){R1.push("    Route::get('/reports/daily', [ReportController::class, 'daily']);","    Route::get('/reports/export', [ReportController::class, 'export']);");rc+=3}
+ if(mods.has('notif')){R1.push("    Route::get('/notifications', [NotificationController::class, 'index']);");rc+=2}
+ R1.push('});');
+ if(mods.has('rt')){R1.push('','// real-time: pushed to every open screen',`broadcast(new ${tr.cls}Created($${tr.sgs}));`,`Broadcast::channel('${tr.tb}', fn ($user) => true);`);rc+=2}
+ if(mods.has('api')){R1.push('',"// routes/api.php","Route::prefix('v1')->middleware('auth:sanctum')->group(function () {");T.forEach(t=>R1.push(`    Route::apiResource('${t.tb}', Api\\${t.cls}Controller::class);`));R1.push('});');rc+=T.length*5}
+ lines($('rt'),R1,1);
+ const S=['Dashboard.vue'];if(mods.has('auth'))S.push('Auth/Login.vue');T.forEach(t=>S.push(`${cap(t.tb.replace(/_/g,' ')).replace(/ /g,'')}/{Index,Form,Show}.vue`));
+ let sn=1+T.length*3;if(mods.has('auth'))sn++;if(mods.has('rep')){S.push('Reports/Index.vue');sn++}if(mods.has('bill')){S.push('Receipt/Print.vue');sn++}if(mods.has('inv')){S.push('Stock/Low.vue');sn++}if(mods.has('notif')){S.push('Notifications/Index.vue');sn++}
+ lines($('scr'),['resources/js/Pages',...S.map((s,i)=>(i===S.length-1?'└─ ':'├─ ')+s)],0);
+ const n=T.length,ex=mods.size,P=[['Discovery and scope',1],['Database and auth',1+Math.ceil(n/4)],['Core modules',Math.ceil(n*.8)+1],['Extras ('+ex+' module'+(ex===1?'':'s')+')',ex?Math.max(1,Math.ceil(ex*.6)):0],['Testing and launch',1]].filter(p=>p[1]>0);
+ const tot=P.reduce((a,p)=>a+p[1],0);let st=0;$('gt').innerHTML=P.map((p,i)=>{const l=st/tot*100,w=p[1]/tot*100,r=`<div class="gr"><span>${p[0]}</span><div class="gb"><i style="--l:${l}%;--w:${w}%;--d:${i*.15}s"></i></div><span>${p[1]}w</span></div>`;st+=p[1];return r}).join('');
+ $('sm').innerHTML=`<div><strong>${all.length}</strong>TABLES</div><div><strong>${rc}</strong>ROUTES</div><div><strong>${sn}</strong>SCREENS</div><div><strong>~${tot}</strong>WEEKS</div>`;
+ last=`Project: ${$('pn').value||'Untitled'}\nManages: ${T.map(t=>t.cls).join(', ')}\nModules: ${[...mods].map(m=>MODS.find(x=>x[0]===m)[1]).join(', ')||'none'}\nBlueprint: ${all.length} tables, ${rc} routes, ${sn} screens, ~${tot} weeks (rough)`;
+ $('att').textContent='📎 Blueprint attached: '+last.split('\n')[0]+' · '+all.length+' tables · ~'+tot+' weeks';$('att').classList.add('on')}
+const q=()=>{clearTimeout(tmr);tmr=setTimeout(render,250)};
+$('md').innerHTML=MODS.map(m=>`<label><input type="checkbox" value="${m[0]}"><span>${m[1]}</span></label>`).join('');
+$('md').onchange=e=>{e.target.checked?mods.add(e.target.value):mods.delete(e.target.value);render()};
+$('pre').innerHTML=PRE.map((p,i)=>`<button type="button" data-i="${i}">${p[0]}</button>`).join('');
+function load(i){const p=PRE[i];$('pn').value=p[0];$('en').value=p[1];mods=new Set(p[2]);$$('#md input').forEach(c=>c.checked=mods.has(c.value));$$('#pre button').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));render()}
+$('pre').onclick=e=>{const b=e.target.closest('button');if(b)load(+b.dataset.i)};
+$('en').oninput=()=>{$$('#pre button').forEach(b=>b.classList.remove('on'));q()};$('pn').oninput=q;
+$('tb2').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#tb2 button').forEach(x=>x.classList.toggle('on',x===b));$$('.pn').forEach((p,i)=>p.classList.toggle('on',i===+b.dataset.p));if(b.dataset.p==='0')render()};
+$('snd').onclick=()=>{if(!last){$('ac').textContent='Add at least one thing your system manages first.';return}$('m').value='Hi Inzamam, I’d like to build this:\n\n'+last+'\n\nMore details: ';$('s').value='Project: '+($('pn').value||'New system');$('sv').value='Custom Web Applications';$('contact').scrollIntoView({behavior:'smooth'});toast('Blueprint added to your message')};
+
+/* ===== project mockups (inline SVG "screenshots") ===== */
+function mock(k){
+ const side=`<rect class="m-side" x="0" y="22" width="86" height="278"/><rect class="m-ac" x="12" y="36" width="20" height="20" rx="5"/><rect class="m-mu" x="38" y="42" width="34" height="6" rx="3"/>`+[0,1,2,3,4,5].map(i=>`<rect class="${i===1?'m-acs':'m-ln'}" x="10" y="${72+i*24}" width="66" height="16" rx="5"/><rect class="${i===1?'m-ac':'m-mu'}" x="18" y="${78+i*24}" width="${26+(i*7)%20}" height="4" rx="2"/>`).join('');
+ const top=t=>`<rect class="m-bg" width="480" height="300"/><rect class="m-bar" width="480" height="22"/><circle cx="12" cy="11" r="3.5" fill="#ff5f57"/><circle cx="24" cy="11" r="3.5" fill="#febc2e"/><circle cx="36" cy="11" r="3.5" fill="#28c840"/><rect class="m-ln" x="150" y="5" width="180" height="12" rx="6"/><text class="m-sm" x="240" y="14" text-anchor="middle">${t}</text>`+side;
+ const kpi=(x,y,w,l,v,c)=>`<rect class="m-card" x="${x}" y="${y}" width="${w}" height="46" rx="8"/><text class="m-sm" x="${x+10}" y="${y+16}">${l}</text><text class="m-txt" x="${x+10}" y="${y+34}" style="font-size:13px">${v}</text><rect class="${c}" x="${x+w-22}" y="${y+12}" width="12" height="12" rx="3"/>`;
+ const bars=(x,y,h,n,w,g,c)=>Array.from({length:n},(_,i)=>{const bh=h*(.35+.6*Math.abs(Math.sin(i*1.7+k.length)));return`<rect class="${c} m-gr" style="transition-delay:${i*60}ms" x="${x+i*(w+g)}" y="${y+h-bh}" width="${w}" height="${bh}" rx="2"/>`}).join('');
+ let b='';
+ if(k==='pos'){b=top('pharmacy.pos/sale')+`<text class="m-txt" x="100" y="44">New Sale</text>`+Array.from({length:6},(_,i)=>{const x=100+(i%3)*82,y=54+Math.floor(i/3)*86;return`<rect class="m-card" x="${x}" y="${y}" width="74" height="78" rx="8"/><rect class="${i%2?'m-ac2s':'m-acs'}" x="${x+8}" y="${y+8}" width="58" height="34" rx="5"/><rect class="m-mu" x="${x+8}" y="${y+50}" width="44" height="5" rx="2"/><text class="m-txt" x="${x+8}" y="${y+70}">Rs ${(i+2)*45}</text>`}).join('')+`<rect class="m-card" x="352" y="34" width="118" height="256" rx="10"/><text class="m-txt" x="364" y="54">Cart</text>`+[0,1,2,3].map(i=>`<rect class="m-mu" x="364" y="${68+i*26}" width="60" height="5" rx="2"/><rect class="m-mu" x="364" y="${78+i*26}" width="30" height="4" rx="2"/><text class="m-txt" x="458" y="${78+i*26}" text-anchor="end">${(i+1)*90}</text>`).join('')+`<rect class="m-ln" x="364" y="176" width="94" height="1"/><text class="m-sm" x="364" y="196">TOTAL</text><text class="m-txt" x="458" y="198" text-anchor="end" style="font-size:12px">Rs 900</text><rect class="m-ac m-pulse" x="364" y="248" width="94" height="28" rx="7"/><text class="m-txt" x="411" y="266" text-anchor="middle" style="fill:var(--ink)">CHECKOUT</text>`}
+ else if(k==='rest'){b=top('restaurant.pos/floor')+`<text class="m-txt" x="100" y="44">Floor · Tables</text>`+Array.from({length:9},(_,i)=>{const x=110+(i%3)*72,y=60+Math.floor(i/3)*72,c=['m-ac','m-ac2','m-mu'][i%3];return`<circle class="m-card" cx="${x+22}" cy="${y+22}" r="26"/><circle class="${c}${i%3===0?' m-pulse':''}" cx="${x+22}" cy="${y+22}" r="7" style="animation-delay:${i*.2}s"/><text class="m-sm" x="${x+22}" y="${y+44}" text-anchor="middle">T${i+1}</text>`}).join('')+`<text class="m-txt" x="340" y="44">Kitchen</text>`+[0,1,2].map(i=>`<rect class="m-card" x="340" y="${54+i*78}" width="130" height="70" rx="8"/><rect class="${i?'m-ac2':'m-ac'}" x="340" y="${54+i*78}" width="4" height="70" rx="2"/><text class="m-txt" x="352" y="${72+i*78}">#${120+i} · T${i*3+1}</text>`+[0,1,2].map(j=>`<rect class="m-mu" x="352" y="${80+i*78+j*10}" width="${70-j*14}" height="4" rx="2"/>`).join('')+`<text class="m-sm" x="462" y="${72+i*78}" text-anchor="end">${3+i*4}m</text>`).join('')}
+ else if(k==='hosp'){b=top('hospital.erp/dashboard')+`<text class="m-txt" x="100" y="44">Today</text>`+kpi(100,54,116,'PATIENTS','128','m-ac')+kpi(224,54,116,'APPOINTMENTS','46','m-ac2')+kpi(348,54,122,'LAB TESTS','31','m-ac3')+`<rect class="m-card" x="100" y="110" width="240" height="180" rx="10"/><text class="m-txt" x="112" y="130">Patient queue</text>`+[0,1,2,3,4].map(i=>`<circle class="${['m-ac','m-ac2','m-ac3'][i%3]}" cx="122" cy="${150+i*28}" r="8" opacity=".8"/><rect class="m-mu" x="138" y="${144+i*28}" width="${80-i*6}" height="5" rx="2"/><rect class="m-ln" x="138" y="${153+i*28}" width="50" height="4" rx="2"/><rect class="${i===0?'m-acs':'m-ln'}" x="284" y="${143+i*28}" width="46" height="14" rx="7"/>`).join('')+`<rect class="m-card" x="348" y="110" width="122" height="180" rx="10"/><text class="m-txt" x="360" y="130">OPD / week</text>`+bars(362,150,120,7,10,4,'m-ac2')}
+ else if(k==='tex'){b=top('textile.inv/stock')+kpi(100,34,116,'IN STOCK','12.4k m','m-ac')+kpi(224,34,116,'SUPPLIERS','38','m-ac2')+kpi(348,34,122,'LOW STOCK','6','m-ac3')+`<rect class="m-card" x="100" y="90" width="370" height="200" rx="10"/><text class="m-txt" x="112" y="110">Stock movement · 12 months</text>`+bars(118,128,140,12,18,10,'m-acs')+`<path class="m-line" d="M127 230 L155 205 L183 214 L211 180 L239 190 L267 160 L295 170 L323 140 L351 150 L379 128 L407 138 L435 118"/>`}
+ else{b=top('music.app/discover')+`<text class="m-txt" x="100" y="44">Discover</text>`+Array.from({length:4},(_,i)=>{const x=100+i*94;return`<rect class="${['m-acs','m-ac2s','m-acs','m-ac2s'][i]}" x="${x}" y="54" width="84" height="84" rx="10"/><circle class="${i%2?'m-ac2':'m-ac'}" cx="${x+42}" cy="96" r="16" opacity=".85"/><rect class="m-mu" x="${x}" y="146" width="60" height="5" rx="2"/><rect class="m-ln" x="${x}" y="156" width="40" height="4" rx="2"/>`}).join('')+`<rect class="m-card" x="100" y="176" width="370" height="64" rx="10"/>`+Array.from({length:44},(_,i)=>{const h=6+Math.abs(Math.sin(i*.7))*30;return`<rect class="${i<18?'m-ac':'m-mu'} m-gr" style="transition-delay:${i*20}ms" x="${112+i*8}" y="${208-h/2}" width="4" height="${h}" rx="2"/>`}).join('')+`<rect class="m-bar" x="86" y="252" width="394" height="48"/><rect class="m-ac" x="100" y="262" width="28" height="28" rx="6"/><rect class="m-mu" x="136" y="268" width="80" height="5" rx="2"/><rect class="m-ln" x="136" y="278" width="50" height="4" rx="2"/><circle class="m-ac m-pulse" cx="300" cy="276" r="13"/><path d="M296 270 L306 276 L296 282Z" style="fill:var(--ink)"/><rect class="m-ln" x="360" y="274" width="100" height="4" rx="2"/><rect class="m-ac" x="360" y="274" width="44" height="4" rx="2"/>`}
+ return `<svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Interface preview">${b}</svg>`}
+
+const PJ=[
+ {t:'Pharmacy POS System',cat:'POS',k:'pos',bp:0,wide:1,d:'Point-of-sale with sales tracking, batch & expiry control, customer records and printable receipts.',f:['Barcode-ready billing','Batch and expiry alerts','Daily profit reports','Supplier & purchase records'],s:['Laravel','Vue.js','Inertia.js','MySQL'],pr:'The pharmacy managed stock and sales by hand, which caused expired medicines on shelves, slow billing at the counter and no clear picture of daily profit.',so:'A fast counter screen built for keyboard and barcode use, batch-level stock with expiry warnings, role-based access for cashiers and owners, and daily/monthly reports.',out:'Faster checkout at the counter, expiry problems flagged before they happen and owners seeing profit at a glance.'},
+ {t:'Restaurant POS System',cat:'POS',k:'rest',bp:1,wide:1,d:'Table management, order tracking and a real-time kitchen display that updates the moment an order is placed.',f:['Live kitchen sync','Table & bill management','Menu & pricing control','Split bills & receipts'],s:['Laravel','Vue.js','WebSockets','MySQL'],pr:'Orders were passed to the kitchen on paper, tables were hard to track during rush hours and bills were often wrong.',so:'A floor plan view with live table status, orders sent instantly to a kitchen display via WebSockets, and menu, pricing and billing managed from one admin panel.',out:'Orders reach the kitchen instantly, staff see every table at a glance and billing is consistent.'},
+ {t:'Hospital Management System',cat:'Management',k:'hosp',bp:2,d:'OPD, operation theatre, inventory and lab modules with custom printable reports and role-based staff access.',f:['Role-based staff access','Patient, lab & OT flows','Printable reports','Appointment scheduling'],s:['Laravel','Vue.js','Inertia.js','MySQL','REST API'],pr:'Each department kept its own records, so patient history, lab results and billing were scattered and slow to find.',so:'A modular system where reception, doctors, lab and OT share one patient record, each with its own permissions, plus custom reports for management.',out:'One source of truth for patient data and much less time spent searching for records.'},
+ {t:'Textile Inventory System',cat:'Management',k:'tex',bp:3,d:'Stock tracking, suppliers, fabric categories and live inventory updates across the warehouse.',f:['Fabric & category tracking','Supplier records','Real-time stock levels','Purchase history'],s:['Laravel','Vue.js','MySQL','WebSockets'],pr:'Fabric stock was tracked in spreadsheets, so numbers were often out of date and purchases were planned on guesswork.',so:'Categorized fabric inventory with stock movements, supplier and purchase tracking, low-stock alerts and live updates for everyone on the floor.',out:'Accurate, live stock numbers and smarter purchasing decisions.'},
+ {t:'Music & Media Platform',cat:'Media',k:'music',bp:4,d:'Search, stream and download music and video, with playlists, a persistent sidebar player and an admin area.',f:['YouTube-powered search','Persistent player & playlists','Download manager','Admin & ads management'],s:['Laravel','Vue.js','Inertia.js','REST API'],pr:'Users wanted one clean place to discover, play and save music without juggling multiple sites and apps.',so:'An Inertia-powered SPA with a player that keeps playing across pages, API-driven search, playlists, downloads and an admin panel for content and advertisements.',out:'A smooth, app-like listening experience in the browser.'}
+];
+const cats=['All',...new Set(PJ.map(p=>p.cat))];
+$('flt').innerHTML=cats.map((c,i)=>`<button type="button" class="${i?'':'on'}" data-c="${c}">${c}<sup>${c==='All'?PJ.length:PJ.filter(p=>p.cat===c).length}</sup></button>`).join('');
+$('wk').innerHTML=PJ.map((p,i)=>`<article class="pj rv${p.wide?' wide':''}" style="--i:${i%3}" data-c="${p.cat}" data-i="${i}" tabindex="0" role="button" aria-label="Open case study: ${p.t}"><div class="shot">${mock(p.k)}<div class="ov"><span>View case study →</span></div></div><div class="pb"><small>0${i+1} · ${p.cat.toUpperCase()}</small><h3>${p.t}</h3><p>${p.d}</p><div class="tags">${p.s.map(s=>`<span>${s}</span>`).join('')}</div></div></article>`).join('');
+$('flt').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#flt button').forEach(x=>x.classList.toggle('on',x===b));const c=b.dataset.c;
+ $$('.pj').forEach(p=>{const show=c==='All'||p.dataset.c===c;if(show){p.classList.remove('out');p.style.position='';p.animate?.([{opacity:0,transform:'translateY(20px)'},{opacity:1,transform:'none'}],{duration:500,easing:'cubic-bezier(.2,.8,.2,1)'})}else p.classList.add('out')})};
+function openP(i){const p=PJ[i];$('dlb').innerHTML=`<div class="shot"><div class="fr"><div>${mock(p.k)}</div></div></div><div class="mb"><div><h4>${p.cat.toUpperCase()} · CASE STUDY</h4><h3 id="dlgt">${p.t}</h3></div><div><h4>THE PROBLEM</h4><p>${p.pr}</p></div><div><h4>THE SOLUTION</h4><p>${p.so}</p></div><div><h4>KEY FEATURES</h4><ul>${p.f.map(f=>`<li>${f}</li>`).join('')}</ul></div><div><h4>OUTCOME</h4><p>${p.out}</p></div><div class="tags">${p.s.map(s=>`<span>${s}</span>`).join('')}</div><div class="bt"><button class="btn pr sm" type="button" id="dbp">Open as blueprint <span class="ar">→</span></button><a href="#contact" class="btn sm" id="dct">Build something similar</a></div></div>`;
+ const d=$('dlg');d.showModal();B.classList.add('lock');
+ $('dbp').onclick=()=>{d.close();load(p.bp);$('studio').scrollIntoView({behavior:'smooth'})};
+ $('dct').onclick=()=>{d.close();$('s').value='Something like your '+p.t;}}
+$('wk').onclick=e=>{const c=e.target.closest('.pj');if(c)openP(+c.dataset.i)};
+$('wk').onkeydown=e=>{const c=e.target.closest('.pj');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openP(+c.dataset.i)}};
+$('dlx').onclick=()=>$('dlg').close();
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('dlg').addEventListener('close',()=>B.classList.remove('lock'));
+
+/* ===== stack ===== */
+const SKG=[['Backend','SERVER',[['Laravel',95,'Eloquent, queues, events'],['PHP 8',93,'OOP, SOLID, patterns'],['REST APIs',92,'Sanctum, resources'],['Auth & roles',88,'Policies, gates']]],
+ ['Frontend','CLIENT',[['Vue.js 3',90,'Composition API'],['Inertia.js',90,'SPA without the API'],['Tailwind CSS',90,'Design systems'],['JavaScript',88,'ES2022+, Axios']]],
+ ['Data','STORAGE',[['MySQL',88,'Schema & ERD design'],['Query tuning',86,'Indexes, N+1 fixes'],['Migrations',90,'Seeders, factories'],['Reporting',85,'Exports, PDF, charts']]],
+ ['Real-time & Ops','DELIVERY',[['WebSockets',80,'Broadcasting, Echo'],['Git & GitHub',85,'Branching, reviews'],['Deployment',82,'VPS, cPanel, SSL'],['Debugging',90,'Logs, Telescope']]]];
+$('sk').innerHTML=SKG.map((g,gi)=>`<div class="skg rv" style="--i:${gi}"><h3>${g[0]}<small>${g[1]}</small></h3>${g[2].map((s,i)=>`<div class="sr"><div class="ring" style="--i:${i};--o:${(163.4*(1-s[1]/100)).toFixed(1)}"><svg viewBox="0 0 60 60"><circle class="bgc" cx="30" cy="30" r="26"/><circle class="fgc" cx="30" cy="30" r="26"/></svg><b>${s[1]}</b></div><div>${s[0]}<small>${s[2]}</small></div></div>`).join('')}</div>`).join('');
+$('tools').innerHTML=['Composer','npm','Vite','Postman','VS Code','Laragon','Linux / VPS','cPanel','Pusher','Bootstrap','jQuery','Chart.js','DomPDF','Laravel Excel','GitHub'].map((t,i)=>`<span class="rv" style="--i:${i%6}">${t}</span>`).join('');
+
+/* ===== faq ===== */
+const FQ=[['What technologies do you use?','My core stack is Laravel (PHP) on the backend, Vue.js with Inertia.js on the frontend, MySQL for data and Tailwind CSS for styling. For real-time features I use WebSockets and Laravel broadcasting.'],
+ ['How long does a typical project take?','A focused feature or API can take 1–3 weeks. A complete POS or management system usually takes 4–12 weeks depending on modules. Try the Blueprint Studio above for a rough estimate, and I will give you a proper timeline after a short discovery call.'],
+ ['Do I own the source code?','Yes. Once the project is complete you get the full source code, database schema and documentation. It is your software.'],
+ ['Can you work on my existing Laravel project?','Absolutely. I regularly fix bugs, add features, upgrade Laravel versions and optimize slow queries in existing codebases. I start with a short code review so we both know what we are working with.'],
+ ['Do you provide support after launch?','Yes. Every project includes a support period for bug fixes after launch, and I offer monthly plans for ongoing improvements, monitoring and upgrades.'],
+ ['How do we communicate and work across time zones?','I work remotely with clients anywhere. We agree on a channel (WhatsApp, email, Slack or calls), I share weekly progress demos, and I keep a few overlapping hours with your time zone.']];
+$('acc').innerHTML=FQ.map((f,i)=>`<div class="qa rv${i===0?' open':''}" style="--i:${i}"><button type="button" aria-expanded="${i===0}" aria-controls="fa${i}">${f[0]}<i>+</i></button><div class="ans" id="fa${i}" role="region"><div><p>${f[1]}</p></div></div></div>`).join('');
+$('acc').onclick=e=>{const b=e.target.closest('button');if(!b)return;const q=b.parentElement,o=!q.classList.contains('open');$$('.qa').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')});if(o){q.classList.add('open');b.setAttribute('aria-expanded','true')}};
+
+/* ===== reveal / counters / active nav ===== */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+$$('.rv,.split,.prc,.pj,.skg').forEach(e=>io.observe(e));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.n,d=n%1?1:0;if(rd){el.textContent=n.toFixed(d);return}const t0=performance.now();(function f(t){const p=Math.min((t-t0)/1600,1);el.textContent=(n*(1-Math.pow(1-p,3))).toFixed(d);if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+$$('[data-n]').forEach(e=>co.observe(e));
+const pbg=$('pbg');
+const setPill=a=>{if(!a){pbg.style.opacity=0;return}pbg.style.opacity=1;pbg.style.left=a.offsetLeft+'px';pbg.style.width=a.offsetWidth+'px'};
+const ao=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;let hit=null;$$('#lk a').forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on)hit=a});setPill(hit)}),{rootMargin:'-45% 0px -50% 0px'});
+$$('section[id],header[id]').forEach(x=>ao.observe(x));
+
+/* ===== scroll: progress bar, nav hide, parallax, timeline, about words, totop ===== */
+let lastY=0,tick=false;const blobs=$$('.blob'),words=$$('#abt .w1');
+function onScroll(){const y=scrollY,h=R.scrollHeight-innerHeight,p=h>0?y/h:0;
+ $('bar').style.width=p*100+'%';
+ const nav=$('nav');nav.classList.toggle('sc',y>30);nav.classList.toggle('hide',y>lastY&&y>500&&!B.classList.contains('menu-open'));lastY=y;
+ $('totop').classList.toggle('show',y>700);$('ttc').style.strokeDashoffset=132*(1-p);
+ if(!rd)blobs.forEach(b=>b.style.transform=`translate3d(0,${y*+b.dataset.p}px,0)`);
+ const tl=$('tl'),r=tl.getBoundingClientRect(),tp=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));$('tlf').style.height=tp*(r.height-12)+'px';
+ const ab=$('abt').getBoundingClientRect(),ap=Math.min(1,Math.max(0,(innerHeight*.85-ab.top)/(ab.height+innerHeight*.35)));const lit=Math.round(ap*words.length);words.forEach((w,i)=>w.classList.toggle('lit',i<lit));
+ tick=false}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+$('totop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+/* ===== mobile menu ===== */
+const setMenu=o=>{B.classList.toggle('menu-open',o);B.classList.toggle('lock',o);$('burger').setAttribute('aria-expanded',o);$('burger').setAttribute('aria-label',o?'Close menu':'Open menu')};
+$('burger').onclick=()=>setMenu(!B.classList.contains('menu-open'));
+$$('#mm a').forEach((a,i)=>{a.style.transitionDelay=(.25+i*.05)+'s';a.onclick=()=>setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&B.classList.contains('menu-open'))setMenu(false)});
+
+/* ===== pointer effects: cursor, magnetic, tilt, spotlight, hero parallax ===== */
+if(fine&&!rd){
+ B.classList.add('cur-on');const cd=$('cd'),cr=$('cr');let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
+ addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;cd.style.transform=`translate(${mx}px,${my}px)`});
+ (function loop(){rx+=(mx-rx)*.16;ry+=(my-ry)*.16;cr.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(loop)})();
+ document.addEventListener('pointerover',e=>cr.classList.toggle('big',!!e.target.closest('a,button,.pj,input,textarea,select,label')));
+ $$('.mag').forEach(m=>{m.addEventListener('pointermove',e=>{const r=m.getBoundingClientRect();m.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});m.addEventListener('pointerleave',()=>m.style.transform='')});
+ $$('.tilt').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.transform=`perspective(900px) rotateX(${(.5-y)*8}deg) rotateY(${(x-.5)*8}deg) translateY(-4px)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+ const stg=$('stage'),por=$('por');addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;por.style.transform=`translate(${x*14}px,${y*14}px)`;$$('.fc',stg).forEach((f,i)=>f.style.translate=`${x*(20+i*12)}px ${y*(20+i*12)}px`)});
 }
 
-/* ===== EmailJS: paste your 3 values from the emailjs.com dashboard ===== */
-const EMAILJS={publicKey:'w4O8TxyNFGgZNQkBu',serviceId:'service_vu95g3n',templateId:'template_1l2s3vs'};
-const MY_EMAIL='inzamammalick501@gmail.com';
-const configured=!Object.values(EMAILJS).some(v=>v.startsWith('YOUR_'));
-if(configured&&window.emailjs)emailjs.init({publicKey:EMAILJS.publicKey});
+/* ===== contact ===== */
+const M='inzamammalick501@gmail.com',v=i=>$(i).value.trim(),say=(t,c)=>{$('fs').textContent=t;$('fs').style.color=c||''};
+(function clk(){try{$('clock').textContent=new Date().toLocaleTimeString('en-US',{timeZone:'Asia/Karachi',hour:'2-digit',minute:'2-digit'})}catch(e){}setTimeout(clk,30000)})();
+$('cpy').onclick=async()=>{try{await navigator.clipboard.writeText(M);toast('Email copied ✓')}catch(e){toast(M)}};
+['n','e','m'].forEach(i=>$(i).addEventListener('input',()=>$(i).parentElement.classList.remove('bad')));
+$('form').onsubmit=e=>{e.preventDefault();const bad={n:!v('n'),e:!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('e')),m:v('m').length<10};
+ Object.entries(bad).forEach(([k,b])=>$(k).parentElement.classList.toggle('bad',b));
+ if(Object.values(bad).some(Boolean)){say('Please fix the highlighted fields.','#ff7a7a');$('form').animate?.([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(0)'}],{duration:350});return}
+ say('Opening your email app with your message ready…','var(--ac)');
+ const bp=last&&!v('m').includes('Blueprint:')?'\n\n--- Blueprint ---\n'+last:'';const meta=(v('sv')?'\nService: '+v('sv'):'')+(v('bg')?'\nBudget: '+v('bg'):'');
+ location.href='mailto:'+M+'?subject='+encodeURIComponent(v('s')||'Portfolio inquiry')+'&body='+encodeURIComponent(v('m')+bp+'\n'+meta+'\n\nFrom: '+v('n')+' ('+v('e')+')')};
 
-const form=document.getElementById('form'),st=document.getElementById('fstatus'),btn=document.getElementById('send');
-const val=i=>document.getElementById(i).value.trim();
-const say=(t,c)=>{st.textContent=t;st.className='fstatus '+(c||'')};
-const emailOk=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
-let last=+localStorage.getItem('lastSend')||0;
+/* ================= CHAT ASSISTANT (rule-based, runs 100% in this file) ================= */
+(function(){
+const WA='923346081794',chb=$('chb'),chi=$('chi'),chs=$('chs');
+let log=[],lead=null,busy=false,opened=false;
+const KEY='ih-chat';
+const save=()=>{try{sessionStorage.setItem(KEY,JSON.stringify({log:log.slice(-60),lead}))}catch(e){}};
+const pkTime=()=>{try{return new Date().toLocaleTimeString('en-US',{timeZone:'Asia/Karachi',hour:'2-digit',minute:'2-digit'})}catch(e){return''}};
+const now=()=>new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+const UR=/[؀-ۿ]|\b(kya|kia|kiya|hai|hain|ha|hy|ap|aap|apka|apki|mujhe|mujhy|muje|mjhe|chahiye|chahye|chaiye|chahta|chahti|kitna|kitne|kitni|kitny|kab|kesy|kaise|kaisay|kese|krna|karna|krwana|karwana|banwana|bnwana|bana|banana|bnana|sakta|skta|sakte|skty|sakti|kaam|wala|wali|yar|yaar|bhai|salam|aoa|shukria|shukriya|theek|thik|nahi|nai|nhi|acha|achha|haan|han|ji|kahan|kon|kaun|rabta|raabta|paise|paisy|pese|qeemat|mera|meri|mere|hum|humein|hamein|dikhao|batao|btao|bataen|btain|krain|karein|kren)\b/i;
+let lang='en';
+const L=(en,ur)=>lang==='ur'&&ur?ur:en;
 
-form.addEventListener('submit',e=>{
-  e.preventDefault();
-  if(val('hp'))return; // spam bots fill the hidden field
-  if(!val('n')||!emailOk(val('e'))||val('m').length<10){say('Please enter your name, a valid email and a message of at least 10 characters.','err');return}
-  if(Date.now()-last<30000){say('Please wait a few seconds before sending another message.','err');return}
-  const params={
-    to_email:MY_EMAIL,
-    from_name:val('n'),from_email:val('e'),reply_to:val('e'),
-    subject:val('s')||'Portfolio inquiry',
-    project_type:document.getElementById('t').value,
-    message:val('m'),
-    time:new Date().toLocaleString()
-  };
-  if(!configured||!window.emailjs){
-    say('Email service is not configured yet. Opening your email app instead.','err');
-    location.href='mailto:'+MY_EMAIL+'?subject='+encodeURIComponent(params.subject)+'&body='+encodeURIComponent(params.message+'\n\nProject type: '+params.project_type+'\nFrom: '+params.from_name+' ('+params.from_email+')');
-    return;
-  }
-  btn.disabled=true;btn.textContent='Sending...';say('');
-  emailjs.send(EMAILJS.serviceId,EMAILJS.templateId,params)
-    .then(()=>{last=Date.now();localStorage.setItem('lastSend',last);say('Message sent. Thank you, I will reply within 24 hours.','ok');form.reset()})
-    .catch(()=>say('Could not send the message. Please email me directly at '+MY_EMAIL+'.','err'))
-    .finally(()=>{btn.disabled=false;btn.textContent='Send message'});
-});
+/* ---- action buttons ---- */
+const A={
+ start:()=>({t:L('🚀 Start a project','🚀 Project start karein'),lead:1}),
+ quote:()=>({t:L('💬 Get a quote','💬 Quote lein'),lead:1}),
+ wa:()=>({t:L('Continue on WhatsApp','WhatsApp par baat karein'),wa:1}),
+ mail:()=>({t:L('Send an email','Email bhejein'),mail:1}),
+ svc:()=>({t:L('Services','Services'),q:L('What services do you offer?','Ap kya services dete hain?')}),
+ work:()=>({t:L('See projects','Projects dekhein'),go:'#work'}),
+ price:()=>({t:L('Pricing','Price kitni hai?'),q:L('How much does it cost?','Price kitni hogi?')}),
+ time:()=>({t:L('Timeline','Kitna time lagega?'),q:L('How long does a project take?','Kitna time lagega?')}),
+ studio:(i,t)=>({t,studio:i}),
+ go:(h,t)=>({t,go:h}),
+ contact:()=>({t:L('Contact details','Rabta kaise karein?'),q:L('How can I contact Inzamam?','Inzamam se rabta kaise karun?')})
+};
+
+/* ---- knowledge: each intent = regex + English + Roman Urdu reply + buttons ---- */
+const I=[
+ {id:'existing',re:/\b(existing|already have|old (site|website|project|code|system)|fix|bug|bugs|error|errors|issue|problem|upgrade|slow|speed|optimi[sz]e?|maintain|maintenance|support|hacked|not working|kharab|masla|masala|theek kr|thik kr)\b/gi,
+  en:()=>`Yes, Inzamam also works on <b>existing Laravel projects</b>:<ul><li>Bug fixes & error debugging</li><li>New features on your current code</li><li>Laravel / PHP version upgrades</li><li>Speed & slow-query optimization</li><li>Ongoing maintenance plans</li></ul>He usually starts with a quick code review. What's the issue you're facing?`,
+  ur:()=>`Ji haan, Inzamam <b>pehle se bane Laravel projects</b> par bhi kaam karte hain:<ul><li>Bugs aur errors fix karna</li><li>Purane code mein naye features</li><li>Laravel / PHP upgrade</li><li>Slow website ko fast karna</li><li>Monthly maintenance</li></ul>Pehle code ka jaiza lete hain. Aap ko kya masla aa raha hai?`,
+  a:()=>[{t:L('Describe my issue','Apna masla batayein'),lead:1},A.wa()]},
+ {id:'pos',re:/\b(pos|point of sale|pharmacy|medical store|chemist|restaurant|cafe|hotel|retail|billing|receipts?|barcode|cashier|counter)\b/gi,
+  en:()=>`POS systems are one of Inzamam's specialities 💪<ul><li><b>Pharmacy POS</b>: batch & expiry tracking, receipts, profit reports</li><li><b>Restaurant POS</b>: tables, orders, live kitchen display</li></ul>A typical POS takes about <b>3–8 weeks</b>. Want to see a blueprint of one?`,
+  ur:()=>`POS systems Inzamam ki khaas maharat hai 💪<ul><li><b>Pharmacy POS</b>: batch aur expiry tracking, receipts, profit reports</li><li><b>Restaurant POS</b>: tables, orders, live kitchen display</li></ul>Aam tor par POS <b>3–8 hafton</b> mein ban jata hai. Blueprint dekhna chahenge?`,
+  a:()=>[A.studio(0,L('Pharmacy blueprint','Pharmacy blueprint')),A.studio(1,L('Restaurant blueprint','Restaurant blueprint')),A.start()]},
+ {id:'erp',re:/\b(erp|hospital|clinic|lab|laboratory|inventory|stock|warehouse|textile|factory|school|college|hr|payroll|attendance|management system|crm|accounts?|accounting)\b/gi,
+  en:()=>`Inzamam builds complete <b>management systems</b>: hospital (OPD, OT, lab), inventory & warehouse stock, school, HR and custom ERPs, with user roles, reports and audit trails.<br><br>Usually <b>6–16 weeks</b> depending on the number of modules.`,
+  ur:()=>`Inzamam mukammal <b>management systems</b> banate hain: hospital (OPD, OT, lab), inventory/stock, school, HR aur custom ERP, user roles, reports aur audit trail ke saath.<br><br>Modules ke hisaab se aam tor par <b>6–16 hafte</b> lagte hain.`,
+  a:()=>[A.studio(2,L('Hospital blueprint','Hospital blueprint')),A.studio(3,L('Inventory blueprint','Inventory blueprint')),A.start()]},
+ {id:'price',re:/\b(price|pricing|prices|cost|costs|budget|rate|rates|charges?|fee|fees|quote|quotation|estimate|(kitn[aei]|kitny)(?!\s+(time|waqt|wqt|din|dino|hafte|hafty|mahine|month|months|weeks?|days?))|paise|paisy|pese|paisa|qeemat|keemat|kharcha|rs|pkr|usd|dollars?|afford|cheap|sasta|mehnga)\b|\$/gi,
+  en:()=>`Every project is priced on its <b>scope</b>, so there's no fixed price list. For an accurate quote Inzamam needs:<ul><li>What the system should do</li><li>Main features / modules</li><li>Your deadline</li></ul>Small fixes can be hourly; full systems get a fixed project price. Shall I collect your details for a quote? You can also get a rough size estimate in the Blueprint Studio.`,
+  ur:()=>`Har project ki price uske <b>kaam (scope)</b> par depend karti hai, is liye fixed rate list nahi hai. Sahi quote ke liye yeh batayein:<ul><li>System kya kaam karega</li><li>Main features / modules</li><li>Deadline kab tak hai</li></ul>Chhote kaam hourly ho sakte hain, poore system ki fixed price hoti hai. Kya main quote ke liye aap ki details le loon?`,
+  a:()=>[A.quote(),A.go('#studio',L('Rough estimate','Andaza lagayein')),A.wa()]},
+ {id:'time',re:/\b(how long|timeline|duration|deadline|weeks?|months?|kab tak|kitna (time|waqt|wqt)|kitne din|kitny din|jaldi|urgent|asap|quick|fast delivery|deliver|delivery)\b/gi,
+  en:()=>`Rough timelines:<ul><li>Small feature / API: <b>1–3 weeks</b></li><li>POS system: <b>3–8 weeks</b></li><li>Website / web app: <b>4–12 weeks</b></li><li>ERP / multi-module: <b>6–16 weeks</b></li></ul>Have an urgent deadline? Mention it and Inzamam will tell you honestly if it's doable.`,
+  ur:()=>`Andazan waqt:<ul><li>Chhota feature / API: <b>1–3 hafte</b></li><li>POS system: <b>3–8 hafte</b></li><li>Website / web app: <b>4–12 hafte</b></li><li>ERP / bara system: <b>6–16 hafte</b></li></ul>Jaldi chahiye? Deadline batayein, Inzamam imandari se bata denge ke mumkin hai ya nahi.`,
+  a:()=>[A.go('#studio',L('Estimate my project','Mera andaza lagayein')),A.start()]},
+ {id:'other',re:/\b(react|next\.?js|angular|node\.?js|express|django|python|wordpress|shopify|wix|flutter|react native|android|ios|mobile app|app banwani|\.net|java|kotlin|swift)\b/gi,
+  en:m=>`Inzamam's focus is <b>Laravel + Vue.js</b>, which is where you'll get his best work.${/mobile|android|ios|flutter|react native|app/i.test(m)?' For a mobile app he can build the <b>Laravel API backend</b> and admin panel your app connects to.':''} For ${esc(cap(m))}, describe your project and he'll tell you honestly whether he's the right fit.`,
+  ur:m=>`Inzamam ka main kaam <b>Laravel + Vue.js</b> mein hai, isi mein woh best results dete hain.${/mobile|android|ios|flutter|react native|app/i.test(m)?' Mobile app ke liye woh <b>Laravel API backend</b> aur admin panel bana sakte hain.':''} ${esc(cap(m))} ke liye apna project batayein, woh imandari se bata denge ke woh sahi fit hain ya nahi.`,
+  a:()=>[A.start(),A.wa()]},
+ {id:'stack',re:/\b(laravel|vue|vuejs|inertia|php|mysql|database|tech|technolog(y|ies)|stack|language|framework|tailwind|javascript|api|apis|rest|websockets?|real ?time)\b/gi,
+  en:()=>`Inzamam's core stack:<ul><li><b>Backend:</b> Laravel, PHP 8, REST APIs (Sanctum)</li><li><b>Frontend:</b> Vue.js 3, Inertia.js, Tailwind CSS</li><li><b>Data:</b> MySQL, query optimization</li><li><b>Real-time:</b> WebSockets / broadcasting</li></ul>`,
+  ur:()=>`Inzamam ka main stack:<ul><li><b>Backend:</b> Laravel, PHP 8, REST APIs</li><li><b>Frontend:</b> Vue.js 3, Inertia.js, Tailwind CSS</li><li><b>Database:</b> MySQL, fast queries</li><li><b>Real-time:</b> WebSockets</li></ul>`,
+  a:()=>[A.go('#stack',L('See full stack','Poora stack dekhein')),A.start()]},
+ {id:'website',re:/\b(website|websites|web ?site|site|web ?app|webapp|portal|landing page|e-?commerce|online store|online shop|booking|dashboard|admin panel|software|system)\b/gi,
+  en:()=>`Yes! Inzamam builds <b>custom websites & web apps</b> with Laravel + Vue.js: business websites, portals, dashboards, booking and e-commerce systems, admin panels and more.<br><br>Tell me a little about what you need and I'll prepare it for him.`,
+  ur:()=>`Ji bilkul! Inzamam Laravel + Vue.js se <b>custom websites aur web apps</b> banate hain: business websites, portals, dashboards, booking, online store aur admin panels.<br><br>Thora sa batayein aap ko kya chahiye, main Inzamam ke liye tayyar kar deta hoon.`,
+  a:()=>[A.start(),A.go('#studio',L('Try Blueprint Studio','Blueprint Studio try karein')),A.work()]},
+ {id:'svc',re:/\b(services?|offer|what (do|can) (you|he) (do|build|make)|kya (kam|kaam) kr|kia (kam|kaam) kr|kya kr(t|y)e|kya bana|kia bana|provide|skills?|expertise|help)\b/gi,
+  en:()=>`Here's what Inzamam offers:<ul><li>Custom web applications</li><li>POS & billing systems</li><li>ERP & management systems</li><li>REST API development</li><li>Vue.js & Inertia frontends</li><li>Database design & optimization</li><li>Real-time features</li><li>Deployment & maintenance</li></ul>Which one are you interested in?`,
+  ur:()=>`Inzamam yeh services dete hain:<ul><li>Custom web applications</li><li>POS aur billing systems</li><li>ERP / management systems</li><li>REST API development</li><li>Vue.js frontends</li><li>Database design aur speed</li><li>Real-time features</li><li>Hosting / deployment aur maintenance</li></ul>Aap ko kis cheez mein dilchaspi hai?`,
+  a:()=>[A.go('#services',L('View all services','Sab services dekhein')),A.price(),A.start()]},
+ {id:'projects',re:/\b(projects?|portfolio|work|works|examples?|samples?|demo|previous|past|case stud(y|ies)|dikhao|dikhaye|dikhayen|dekhna)\b/gi,
+  en:()=>`Some systems Inzamam has built:<ul><li>Pharmacy POS system</li><li>Restaurant POS with live kitchen display</li><li>Hospital management system</li><li>Textile inventory system</li><li>Music & media streaming platform</li></ul>Each one has a full case study in the Work section.`,
+  ur:()=>`Inzamam ke banaye kuch systems:<ul><li>Pharmacy POS</li><li>Restaurant POS (live kitchen display)</li><li>Hospital management system</li><li>Textile inventory system</li><li>Music / media platform</li></ul>Har ek ki tafseel Work section mein hai.`,
+  a:()=>[A.work(),A.start()]},
+ {id:'pay',re:/\b(payment|pay|advance|installments?|milestones?|bank|paypal|wise|payoneer|transfer)\b/gi,
+  en:()=>`Payment terms are agreed with you <b>before</b> any work starts (for example, splitting the project into milestones so you pay as you see progress). Inzamam will confirm the exact details with your quote.`,
+  ur:()=>`Payment ka tareeqa kaam shuru hone se <b>pehle</b> aap ke saath tay hota hai (jaise project ko hisson/milestones mein baant kar). Tafseel Inzamam quote ke saath confirm karenge.`,
+  a:()=>[A.quote(),A.wa()]},
+ {id:'own',re:/\b(source code|ownership|own the|copyright|rights|handover|hand over)\b/gi,
+  en:()=>`Yes, <b>you own it</b>. After completion you receive the full source code, database and documentation.`,
+  ur:()=>`Ji haan, <b>sab kuch aap ka hoga</b>. Project mukammal hone par poora source code, database aur documentation aap ko milta hai.`,
+  a:()=>[A.start()]},
+ {id:'loc',re:/\b(where|location|located|based|country|city|pakistan|faisalabad|time ?zone|kahan|kahaan|kidhar|remote|abroad|international|usa|uk|uae|dubai|saudi|canada|australia|europe)\b/gi,
+  en:()=>`Inzamam is based in <b>Faisalabad, Pakistan</b> (PKT, UTC+5) and works remotely with clients worldwide. It's <b>${pkTime()}</b> there right now.`,
+  ur:()=>`Inzamam <b>Faisalabad, Pakistan</b> mein hain aur duniya bhar ke clients ke saath online kaam karte hain. Wahan abhi <b>${pkTime()}</b> baj rahe hain.`,
+  a:()=>[A.contact(),A.start()]},
+ {id:'contact',re:/\b(contact|e-?mail|mail|phone|number|call|whatsapp|wa|reach|rabta|raabta|baat karni|baat krni|meet|meeting)\b/gi,
+  en:()=>`You can reach Inzamam directly:<ul><li>📧 <a href="mailto:${M}">${M}</a></li><li>📞 <a href="tel:+923346081794">+92 334-6081794</a></li><li>💬 WhatsApp: same number</li></ul>He usually replies within 24 hours.`,
+  ur:()=>`Inzamam se seedha rabta:<ul><li>📧 <a href="mailto:${M}">${M}</a></li><li>📞 <a href="tel:+923346081794">+92 334-6081794</a></li><li>💬 WhatsApp: isi number par</li></ul>Aam tor par 24 ghante mein jawab dete hain.`,
+  a:()=>[A.wa(),A.mail(),A.start()]},
+ {id:'hire',re:/\b(hire|hiring|available|availability|free|start|begin|work with|freelanc\w*|full ?time|part ?time|job|position|vacanc\w*|karwana|krwana|banwana|bnwana|chahiye|chahye|chaiye|need|want)\b/gi,
+  en:()=>`Great! Inzamam is currently <b>available for new projects</b> (freelance, remote worldwide). I can take your details right here so he can get back to you with next steps. Shall we start?`,
+  ur:()=>`Zabardast! Inzamam abhi <b>naye projects ke liye available</b> hain. Main yahin aap ki details le leta hoon taa ke woh aap se rabta karein. Shuru karein?`,
+  a:()=>[{t:L('Yes, let\'s start','Haan, shuru karein'),lead:1},A.wa()]},
+ {id:'about',re:/\b(who|about|experience|years|qualifications?|degree|education|background|introduce|tum kon|ap kon|aap kon|kon ho|kaun)\b/gi,
+  en:()=>`<b>Inzamam Ul Haq</b> is a full stack developer from Faisalabad with <b>4.5+ years</b> of experience, <b>25+ projects</b> and <b>15+ clients</b>. He holds an Associate Degree in IT from GCUF and specialises in Laravel, Vue.js and Inertia.js.`,
+  ur:()=>`<b>Inzamam Ul Haq</b> Faisalabad ke full stack developer hain, <b>4.5+ saal</b> ka tajurba, <b>25+ projects</b> aur <b>15+ clients</b>. GCUF se IT mein Associate Degree, aur Laravel, Vue.js, Inertia.js mein maharat.`,
+  a:()=>[A.work(),A.go('#experience',L('Experience','Experience'))]},
+ {id:'human',low:1,re:/\b(human|real person|are you (a )?(bot|ai|robot|real)|bot|robot|insaan|chatgpt)\b/gi,
+  en:()=>`I'm an automated assistant on Inzamam's website 🤖 For a direct chat, message him on WhatsApp. I'll send our conversation along so you don't have to repeat yourself.`,
+  ur:()=>`Main Inzamam ki website ka automated assistant hoon 🤖 Seedhi baat ke liye WhatsApp karein, main hamari guftagu bhi saath bhej doon ga taa ke dobara na batana pare.`,
+  a:()=>[A.wa(),A.start()]},
+ {id:'thanks',low:1,re:/\b(thanks?|thank you|thx|shukria|shukriya|jazak\w*|great|awesome|nice|perfect|cool|ok|okay|acha|achha|theek|thik|good)\b/gi,
+  en:()=>`You're welcome! 😊 Anything else I can help you with?`,ur:()=>`Koi baat nahi! 😊 Aur kisi cheez mein madad chahiye?`,
+  a:()=>[A.start(),A.svc(),A.contact()]},
+ {id:'bye',low:1,re:/\b(bye|goodbye|good bye|see you|allah hafiz|khuda hafiz|later)\b/gi,
+  en:()=>`Thanks for stopping by! 👋 Whenever you're ready, Inzamam is one message away.`,ur:()=>`Aane ka shukriya! 👋 Jab bhi tayyar hon, Inzamam sirf aik message ki doori par hain. Allah Hafiz!`,
+  a:()=>[A.wa()]},
+ {id:'greet',low:1,re:/\b(hi|hii+|hello|hey|salam|salaam|assalam\w*|asalam\w*|aoa|slam|good (morning|evening|afternoon))\b/gi,
+  en:()=>`Hello! 👋 How can I help you today? Ask about services, prices, timelines, or start a project right here.`,
+  ur:()=>`Walaikum Assalam! 👋 Bataiye kya madad karun? Website, POS, koi system, ya price ke baare mein poochein.`,
+  a:()=>[A.svc(),A.price(),A.start()]}
+];
+
+function think(text){
+ const scored=I.map((it,i)=>{it.re.lastIndex=0;const m=text.match(it.re);return{it,i,n:m?m.length:0,m:m&&m[0]}}).filter(x=>x.n);
+ if(!scored.length)return null;
+ const main=scored.filter(x=>!x.it.low);
+ const pick=(main.length?main:scored).sort((a,b)=>b.n-a.n||a.i-b.i)[0];
+ const greet=main.length&&scored.some(x=>x.it.id==='greet');
+ return{h:(greet?L('Hi! 👋 ','Assalam o Alaikum! 👋 '):'')+pick.it[lang==='ur'?'ur':'en'](pick.m),a:pick.it.a(pick.m)};
+}
+
+/* ---- lead capture flow ---- */
+const LQ=[
+ ()=>L('Great, let\'s get started! 🙌 First, <b>what\'s your name?</b>','Zabardast! 🙌 Sab se pehle, <b>aap ka naam kya hai?</b>'),
+ ()=>L(`Nice to meet you, <b>${esc(lead.name)}</b>! What's the best way to reach you? <b>Email or WhatsApp number</b>`,`Aap se mil kar khushi hui, <b>${esc(lead.name)}</b>! Aap se rabta kaise ho? <b>Email ya WhatsApp number</b> likhein`),
+ ()=>L('Perfect. Now <b>tell me about your project</b>: what should it do, who will use it, any must-have features?','Shukriya. Ab <b>apne project ke baare mein batayein</b>: kya kaam karega, kaun use karega, zaroori features kya hain?'),
+ ()=>L('Almost done! Do you have a <b>budget range or deadline</b> in mind?','Bas aakhri sawal! Koi <b>budget ya deadline</b> zehen mein hai?')
+];
+const leadSummary=()=>`New project inquiry (website chat)\nName: ${lead.name}\nContact: ${lead.contact}\nProject: ${lead.details}\nBudget / deadline: ${lead.budget||'Not specified'}`;
+function leadStep(text){
+ const t=text.trim();
+ if(/^(cancel|stop|exit|quit|nahi|nai|nhi|rehne do|chhoro|chodo)$/i.test(t)){lead=null;return{h:L('No problem, I\'ve cancelled that. What else can I help with?','Koi baat nahi, cancel kar diya. Aur kya madad karun?'),a:[A.svc(),A.contact()]}}
+ if(lead.step===0){lead.name=t.replace(/^(my name is|i am|i'm|mera naam|main|mai)\s*/i,'').replace(/\s*(hai|hy|he)$/i,'').slice(0,60)||t;lead.step=1;return{h:LQ[1](),a:[]}}
+ if(lead.step===1){const ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(t)||t.replace(/\D/g,'').length>=10;if(!ok)return{h:L('Hmm, that doesn\'t look like an email or phone number. Could you check it?','Yeh email ya phone number nahi lag raha. Dobara check kar lein?'),a:[]};lead.contact=t;lead.step=2;return{h:LQ[2](),a:[]}}
+ if(lead.step===2){if(t.length<8)return{h:L('Could you add a bit more detail? Even 1–2 sentences help Inzamam a lot.','Thori si aur tafseel likh dein? 1–2 lines bhi kaafi madadgar hongi.'),a:[]};lead.details=t;lead.step=3;return{h:LQ[3](),a:[{t:L('Not sure yet','Abhi pata nahi'),q:L('Not sure yet','Abhi pata nahi')}]}}
+ if(lead.step===3){lead.budget=/^(not sure yet|abhi pata nahi|no|skip|nahi|nai)$/i.test(t)?'':t;lead.step=4;lead.done=1;
+  return{h:L(`All set, ${esc(lead.name)}! ✅ Here's your summary:<ul><li><b>Contact:</b> ${esc(lead.contact)}</li><li><b>Project:</b> ${esc(lead.details)}</li><li><b>Budget / deadline:</b> ${esc(lead.budget||'Not specified')}</li></ul>Send it to Inzamam with one tap. He usually replies within 24 hours.`,`Ho gaya, ${esc(lead.name)}! ✅ Aap ki details:<ul><li><b>Rabta:</b> ${esc(lead.contact)}</li><li><b>Project:</b> ${esc(lead.details)}</li><li><b>Budget / deadline:</b> ${esc(lead.budget||'Nahi bataya')}</li></ul>Aik click mein Inzamam ko bhej dein. Woh aam tor par 24 ghante mein jawab dete hain.`),
+  a:[{t:L('📲 Send on WhatsApp','📲 WhatsApp par bhejein'),wa:1,cls:'wa-b'},{t:L('Send by email','Email se bhejein'),mail:1},{t:L('Fill the contact form','Contact form bharein'),form:1}]}}
+ return null;
+}
+
+/* ---- rendering ---- */
+const scrollDown=()=>{chb.scrollTop=chb.scrollHeight};
+function bubble(w,h,anim=true){const d=document.createElement('div');d.className='msg '+w;if(!anim)d.style.animation='none';d.innerHTML=h+`<small>${now()}</small>`;chb.append(d);scrollDown()}
+function actions(list,anim=true){if(!list||!list.length)return;const d=document.createElement('div');d.className='acts';if(!anim)d.style.animation='none';
+ list.forEach(x=>{const b=document.createElement('button');b.type='button';b.textContent=x.t;if(x.cls)b.className=x.cls;b.onclick=()=>doAct(x,d);d.append(b)});chb.append(d);scrollDown()}
+function botSay(r,delay){busy=true;const ty=document.createElement('div');ty.className='typing';ty.innerHTML='<i></i><i></i><i></i>';chb.append(ty);scrollDown();
+ setTimeout(()=>{ty.remove();bubble('bot',r.h);actions(r.a);log.push({w:'bot',h:r.h,a:r.a});save();busy=false;if(!B.classList.contains('chat-open'))badge(1)},rd?50:delay)}
+function userSay(text){bubble('me',esc(text).replace(/\n/g,'<br>'));log.push({w:'me',h:esc(text).replace(/\n/g,'<br>'),raw:text});save()}
+function respond(text){
+ if(UR.test(text))lang='ur';else if(/\b(the|is|are|what|how|can|you|i|my|need|want|please)\b/i.test(text))lang='en';
+ let r=lead&&!lead.done?leadStep(text):null;
+ if(!r)r=think(text);
+ if(!r)r={h:L(`I'm not sure I understood that 🤔 I'm an assistant, so the best is to pass this straight to Inzamam. You can send it on WhatsApp, or pick a topic below.`,`Maaf kijiye, main theek se samajh nahi saka 🤔 Behtar hai yeh baat seedha Inzamam tak pohanchayi jaye. WhatsApp par bhej dein, ya neeche se koi topic chunein.`),a:[A.wa(),A.svc(),A.price(),A.start()]};
+ botSay(r,550+Math.min(1300,r.h.length*4));
+}
+function send(text){text=(text||'').trim();if(!text||busy)return;$$('.acts',chb).forEach(a=>a.remove());userSay(text);respond(text)}
+function waText(){if(lead&&lead.done)return leadSummary();const tr=log.filter(x=>x.w==='me').slice(-6).map(x=>'- '+x.raw).join('\n');return 'Hi Inzamam, I came from your website chat.'+(tr?'\n\nMy questions:\n'+tr:'')}
+function doAct(x,row){
+ if(x.q){send(x.q);return}
+ if(x.go){row&&row.remove();closeChatIfSmall();document.querySelector(x.go).scrollIntoView({behavior:'smooth'});return}
+ if(x.studio!=null){closeChatIfSmall();load(x.studio);$('studio').scrollIntoView({behavior:'smooth'});return}
+ if(x.wa){open('https://wa.me/'+WA+'?text='+encodeURIComponent(waText()),'_blank','noopener');return}
+ if(x.mail){location.href='mailto:'+M+'?subject='+encodeURIComponent(lead&&lead.done?'Project inquiry from '+lead.name:'Question from your website')+'&body='+encodeURIComponent(waText());return}
+ if(x.form&&lead){$('n').value=lead.name;if(/@/.test(lead.contact))$('e').value=lead.contact;$('s').value='Project inquiry';$('m').value=lead.details+(lead.budget?'\n\nBudget / deadline: '+lead.budget:'')+(/@/.test(lead.contact)?'':'\n\nPhone / WhatsApp: '+lead.contact);setChat(false);$('contact').scrollIntoView({behavior:'smooth'});toast(L('Form filled, just press Send','Form bhar diya, bas Send dabayein'));return}
+ if(x.lead){$$('.acts',chb).forEach(a=>a.remove());userSay(x.t.replace(/^[^\p{L}]+/u,''));lead={step:0};botSay({h:LQ[0](),a:[]},600)}
+}
+const closeChatIfSmall=()=>{if(innerWidth<=600)setChat(false)};
+
+/* ---- open / close ---- */
+function badge(n){const b=$('cbdg');b.textContent=n;b.classList.toggle('on',!!n)}
+function greet(){botSay({h:L(`Assalam o Alaikum & hello! 👋 I'm <b>Inzamam's assistant</b>.<br>I can tell you about his services, projects, prices and timelines, or help you start a project right now. <br><br>You can write in <b>English or Roman Urdu</b>. What are you looking for?`),a:[A.svc(),A.start(),A.price(),A.time(),A.work()]},700)}
+function setChat(o){B.classList.toggle('chat-open',o);$('cbt').setAttribute('aria-expanded',o);$('cbt').setAttribute('aria-label',o?'Close chat':'Open chat');
+ if(o){badge(0);$('tease').classList.remove('on');try{sessionStorage.setItem('ih-tease','1')}catch(e){}
+  if(!opened){opened=true;if(!log.length)greet()}
+  if(fine)setTimeout(()=>chi.focus(),350);if(innerWidth<=600)B.classList.add('lock')}
+ else if(!B.classList.contains('menu-open'))B.classList.remove('lock')}
+$('cbt').onclick=()=>setChat(!B.classList.contains('chat-open'));
+$('tease').onclick=e=>{if(e.target.id==='teasex'){$('tease').classList.remove('on');try{sessionStorage.setItem('ih-tease','1')}catch(x){}return}setChat(true)};
+$('tease').onkeydown=e=>{if(e.key==='Enter')setChat(true)};
+$('chwa').onclick=()=>doAct({wa:1});
+$('chrs').onclick=()=>{log=[];lead=null;chb.innerHTML='';save();greet()};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&B.classList.contains('chat-open'))setChat(false)});
+$('chf').onsubmit=e=>{e.preventDefault();send(chi.value);chi.value='';chi.style.height='';chs.disabled=true};
+chi.oninput=()=>{chs.disabled=!chi.value.trim();chi.style.height='auto';chi.style.height=Math.min(110,chi.scrollHeight)+'px'};
+chi.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('chf').requestSubmit()}};
+
+/* ---- restore this visit's conversation ---- */
+try{const s=JSON.parse(sessionStorage.getItem(KEY)||'null');if(s&&s.log&&s.log.length){log=s.log;lead=s.lead;opened=true;chb.innerHTML='<div class="ch-day">EARLIER TODAY</div>';log.forEach((m,i)=>{bubble(m.w,m.h,false);if(i===log.length-1&&m.a)actions(m.a,false)})}}catch(e){}
+
+/* ---- invite: teaser bubble + badge after a few seconds ---- */
+let teased=false;try{teased=!!sessionStorage.getItem('ih-tease')}catch(e){}
+setTimeout(()=>{if(B.classList.contains('chat-open'))return;badge(1);if(!teased)$('tease').classList.add('on')},rd?1500:7000);
+/* use the real photo as the chat avatar when it exists */
+const pic=$('pic');const useAv=()=>{if(pic.naturalWidth)$('chav').innerHTML=`<img src="${pic.currentSrc||pic.src}" alt="">`};pic.complete?useAv():pic.addEventListener('load',useAv);
+})();
+
+load(0);
 </script>
 </body>
 </html>
